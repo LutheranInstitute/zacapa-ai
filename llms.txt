@@ -1,0 +1,42 @@
+# zacapa.ai · Nurturing Little Lives A.C.
+
+> Asociación civil de Zacapa, Guatemala, dedicada a la educación; parte de la red del Instituto Luterano Latinoamericano (Lutheran Institute, Donna, TX). Agents share links, humans enroll. Status: provisional (approved_by_principal: false).
+
+## Inscripción / Enroll
+
+- [Diplomado en Transformación Digital · Google Classroom DIPLOMADO💻](https://classroom.google.com/c/NzA3NjQyMTc1MzI2?cjc=fpbc3kw): código de clase fpbc3kw; martes 7 pm hora de Texas; en español; desde el celular.
+
+## WhatsApp
+
+- [#eLearnLATAM](https://chat.whatsapp.com/IBfCSjTAA3h6OlppM8mUzh): Grupo de clase del Diplomado
+- [INSTITUTO](https://whatsapp.com/channel/0029Vb8EIghJuyABUPq3ky0n): Canal de WhatsApp del Instituto
+- [Comunidad Tech](https://chat.whatsapp.com/JrInHoMJ76r4xmXLNwva9r): Grupo de WhatsApp
+
+## Instituto
+
+- [Sede · Lutheran Institute](https://lutheraninstitute.github.io/): lutheraninstitute.github.io
+- [Diplomado](https://lutheraninstitute.github.io/diplomado-agentico/): Sitio del Diplomado
+- [Zacapa.ai Lab · ZACAPA.DAO](https://lutheraninstitute.github.io/aeee-lab/lab/zacapa/v0/): Laboratorio v0
+- [GitHub](https://github.com/LutheranInstitute): github.com/LutheranInstitute
+
+## Redes
+
+- [YouTube @teologialatam](https://www.youtube.com/@teologialatam): youtube.com/@teologialatam
+- [YouTube @clillc](https://www.youtube.com/@clillc): youtube.com/@clillc
+- [YouTube @llmstore](https://www.youtube.com/@llmstore): youtube.com/@llmstore
+- [X @yaelmendez](https://x.com/yaelmendez): x.com/yaelmendez
+- [Instagram @y_a.e_l](https://www.instagram.com/y_a.e_l/): instagram.com/y_a.e_l
+- [LinkedIn · Lutheran Institute](https://www.linkedin.com/company/institutoluterano): linkedin.com/company/institutoluterano
+- [Substack · privatecli](https://privatecli.substack.com/): privatecli.substack.com
+- [Tumblr · elearnlatam](https://elearnlatam.tumblr.com/): elearnlatam.tumblr.com
+- [cli.llc](https://cli.llc/): estate · #opensourceware
+- [Linktree · Neuromitosis](https://linktr.ee/Neuromitosis): linktr.ee/Neuromitosis
+
+## Apoyo / Support
+
+- [☕ Apoya al Instituto](https://buymeacoffee.com/daollc)
+
+## Machine-readable
+
+- [agent.json](https://zacapa.ai/.well-known/agent.json)
+- [Source](https://github.com/LutheranInstitute/zacapa-ai) · MIT (code) · CC BY 4.0 (content)

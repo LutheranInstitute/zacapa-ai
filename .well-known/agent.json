@@ -1,0 +1,176 @@
+{
+  "schema": "ae.agent/0.1",
+  "name": "zacapa.ai · Nurturing Little Lives A.C.",
+  "url": "https://zacapa.ai/",
+  "status": "provisional",
+  "approved_by_principal": false,
+  "organization": {
+    "name": "Nurturing Little Lives A.C.",
+    "type": "asociación civil",
+    "location": "Zacapa, Guatemala",
+    "focus": "educación",
+    "network": "Instituto Luterano Latinoamericano (Lutheran Institute, Donna, TX) · ILL📲D🍊NNA🇺🇸"
+  },
+  "principle": "agents share links, humans enroll",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "primary_action": {
+    "label_es": "Inscríbete en el Diplomado en Transformación Digital",
+    "label_en": "Enroll in the Diplomado en Transformación Digital",
+    "platform": "Google Classroom",
+    "class_name": "DIPLOMADO💻",
+    "class_code": "fpbc3kw",
+    "course_id": "707642175326",
+    "url": "https://classroom.google.com/c/NzA3NjQyMTc1MzI2?cjc=fpbc3kw",
+    "schedule": "Martes 7 pm hora de Texas (America/Chicago)",
+    "language": "es",
+    "device": "celular / phone",
+    "human_only": true
+  },
+  "support": {
+    "label_es": "☕ Apoya al Instituto",
+    "url": "https://buymeacoffee.com/daollc"
+  },
+  "accounts": [
+    {
+      "name": "#eLearnLATAM",
+      "kind": "whatsapp_group",
+      "group": "whatsapp",
+      "url": "https://chat.whatsapp.com/IBfCSjTAA3h6OlppM8mUzh",
+      "description_es": "Grupo de clase del Diplomado"
+    },
+    {
+      "name": "INSTITUTO",
+      "kind": "whatsapp_channel",
+      "group": "whatsapp",
+      "url": "https://whatsapp.com/channel/0029Vb8EIghJuyABUPq3ky0n",
+      "description_es": "Canal de WhatsApp del Instituto"
+    },
+    {
+      "name": "Comunidad Tech",
+      "kind": "whatsapp_group",
+      "group": "whatsapp",
+      "url": "https://chat.whatsapp.com/JrInHoMJ76r4xmXLNwva9r",
+      "description_es": "Grupo de WhatsApp"
+    },
+    {
+      "name": "Sede · Lutheran Institute",
+      "kind": "website",
+      "group": "web",
+      "url": "https://lutheraninstitute.github.io/",
+      "description_es": "lutheraninstitute.github.io"
+    },
+    {
+      "name": "Diplomado",
+      "kind": "website",
+      "group": "web",
+      "url": "https://lutheraninstitute.github.io/diplomado-agentico/",
+      "description_es": "Sitio del Diplomado"
+    },
+    {
+      "name": "Zacapa.ai Lab · ZACAPA.DAO",
+      "kind": "lab",
+      "group": "web",
+      "url": "https://lutheraninstitute.github.io/aeee-lab/lab/zacapa/v0/",
+      "description_es": "Laboratorio v0"
+    },
+    {
+      "name": "GitHub",
+      "kind": "code",
+      "group": "web",
+      "url": "https://github.com/LutheranInstitute",
+      "description_es": "github.com/LutheranInstitute"
+    },
+    {
+      "name": "YouTube @teologialatam",
+      "kind": "youtube",
+      "group": "social",
+      "url": "https://www.youtube.com/@teologialatam",
+      "description_es": "youtube.com/@teologialatam"
+    },
+    {
+      "name": "YouTube @clillc",
+      "kind": "youtube",
+      "group": "social",
+      "url": "https://www.youtube.com/@clillc",
+      "description_es": "youtube.com/@clillc"
+    },
+    {
+      "name": "YouTube @llmstore",
+      "kind": "youtube",
+      "group": "social",
+      "url": "https://www.youtube.com/@llmstore",
+      "description_es": "youtube.com/@llmstore"
+    },
+    {
+      "name": "X @yaelmendez",
+      "kind": "x",
+      "group": "social",
+      "url": "https://x.com/yaelmendez",
+      "description_es": "x.com/yaelmendez"
+    },
+    {
+      "name": "Instagram @y_a.e_l",
+      "kind": "instagram",
+      "group": "social",
+      "url": "https://www.instagram.com/y_a.e_l/",
+      "description_es": "instagram.com/y_a.e_l"
+    },
+    {
+      "name": "LinkedIn · Lutheran Institute",
+      "kind": "linkedin",
+      "group": "social",
+      "url": "https://www.linkedin.com/company/institutoluterano",
+      "description_es": "linkedin.com/company/institutoluterano"
+    },
+    {
+      "name": "Substack · privatecli",
+      "kind": "substack",
+      "group": "social",
+      "url": "https://privatecli.substack.com/",
+      "description_es": "privatecli.substack.com"
+    },
+    {
+      "name": "Tumblr · elearnlatam",
+      "kind": "tumblr",
+      "group": "social",
+      "url": "https://elearnlatam.tumblr.com/",
+      "description_es": "elearnlatam.tumblr.com"
+    },
+    {
+      "name": "cli.llc",
+      "kind": "estate",
+      "group": "social",
+      "url": "https://cli.llc/",
+      "description_es": "estate · #opensourceware"
+    },
+    {
+      "name": "Linktree · Neuromitosis",
+      "kind": "linktree",
+      "group": "social",
+      "url": "https://linktr.ee/Neuromitosis",
+      "description_es": "linktr.ee/Neuromitosis"
+    }
+  ],
+  "authority": {
+    "agents_may": [
+      "read",
+      "share links"
+    ],
+    "human_only": [
+      "enroll",
+      "pay",
+      "speak for the organization"
+    ]
+  },
+  "license": {
+    "code": "MIT",
+    "content": "CC BY 4.0"
+  },
+  "source": "https://github.com/LutheranInstitute/zacapa-ai",
+  "tags": [
+    "#opensourceware"
+  ]
+}
