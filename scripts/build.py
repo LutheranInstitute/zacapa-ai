@@ -150,8 +150,11 @@ def page(osw, doors, i18n, tv, lang):
     tag_rest = tagline[len(T["home_line_pre"]):] if tagline.startswith(T["home_line_pre"]) else tagline
 
     chans = [[c["n"], c["emoji"], c["nombre"], c["grupo"], c["que"], c["tipo"]] for c in tv["canales"]]
+    # Canal 00 · CAMPUS: local, presenta la vocación educativa y lleva a la inscripción (Yael, 2026-12-29)
+    chans = [[0, "🌉", T["tv0_name"], "CAMPUS", T["tv0_que"], "campus", "#inscribete", T["enroll_btn"] + " ↓"]] + chans
     chans_json = json.dumps(chans, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    c1 = tv["canales"][0]
+    c1 = {"emoji": "🌉", "nombre": T["tv0_name"], "grupo": "CAMPUS", "que": T["tv0_que"]}
+    n_tv = len(tv["canales"])
 
     note = f'          <p class="enroll-note">{E(T["enroll_note"])}</p>\n' if T["enroll_note"] else ""
 
@@ -180,7 +183,7 @@ def page(osw, doors, i18n, tv, lang):
             <img src="{A}assets/hero.jpg" width="640" height="975" alt="{E(T["img_alt"])}" fetchpriority="high" decoding="async">
           </picture>
           <span class="osd" id="tv-osd" aria-live="polite">
-            <span class="num" id="tv-num">{E(T["tv_ch"])} 01 / {len(chans)} · {E(c1["grupo"])}</span>
+            <span class="num" id="tv-num">{E(T["tv_ch"])} 00 / {n_tv} · {E(c1["grupo"])}</span>
             <span class="nm" id="tv-nm">{E(c1["emoji"])} {E(c1["nombre"])}</span>
             <span class="q" id="tv-q">{E(c1["que"])}</span>
           </span>
@@ -188,7 +191,7 @@ def page(osw, doors, i18n, tv, lang):
         </a>
         <div class="ctl">
           <button type="button" id="tv-prev" aria-label="{E(T["tv_prev"])}">◀</button>
-          <a class="open" id="tv-open" href="{TV_OPEN}1">{E(T["tv_open"])} ↗</a>
+          <a class="open" id="tv-open" href="#inscribete">{E(T["enroll_btn"])} ↓</a>
           <button type="button" id="tv-next" aria-label="{E(T["tv_next"])}">▶</button>
         </div>
         <p class="tvx">{E(T["tv_ext"])}</p>
@@ -318,8 +321,9 @@ def page(osw, doors, i18n, tv, lang):
   var base=f.getAttribute("data-base"),lab=f.getAttribute("data-ch"),op=f.getAttribute("data-open");
   function pad(n){{return n<10?"0"+n:""+n}}
   function show(k,fx){{
-    i=(k+C.length)%C.length;var x=C[i],u=base+x[0];
-    $("tv-num").textContent=lab+" "+pad(x[0])+" / "+C.length+" · "+x[3];
+    i=(k+C.length)%C.length;var x=C[i],u=x[6]||base+x[0];
+    $("tv-num").textContent=lab+" "+pad(x[0])+" / "+(C.length-1)+" · "+x[3];
+    o.textContent=x[7]||op+" ↗";
     $("tv-nm").textContent=x[1]+" "+x[2];
     $("tv-q").textContent=x[4];
     s.href=u;o.href=u;s.setAttribute("aria-label",op+": "+lab+" "+x[0]+", "+x[2]);
@@ -467,7 +471,7 @@ def page_problems(osw, doors, i18n, tv, lang, html_text):
     if 'id="red"' not in html_text:
         p.append(f"{rel}: falta el ancla #red")
     m = re.search(r'<script type="application/json" id="canales">(.*?)</script>', html_text, re.S)
-    if not m or len(json.loads(m.group(1).replace("<\\/", "</"))) != tv["count"]:
+    if not m or len(json.loads(m.group(1).replace("<\\/", "</"))) != tv["count"] + 1:  # + canal 00 CAMPUS
         p.append(f"{rel}: los canales del PLÆYR no coinciden con tv/canales.json")
     if re.search(r"<(iframe|audio|video|embed|object)\b", html_text):
         p.append(f"{rel}: el PLÆYR no debe incrustar medios")
