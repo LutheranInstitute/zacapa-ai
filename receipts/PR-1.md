@@ -3,7 +3,7 @@
 - Agente: Hark (rol constructor), autenticado en GitHub como **LutheranInstitute**.
 - Rama: `agent/hark/landing-v1` desde `main` @ `910b237`. Fusiona solo con el sí de Yael.
 - No tocados: `CNAME`, `.nojekyll`, `LICENSE`, `favicon.svg`, DNS, configuración de Pages.
-- `approved_by_principal`: `false`.
+- `approved_by_principal`: `true` · aprobado por Yael Méndez, 2026-12-29T21:03-06:00: «Make it live public when done».
 
 ## Qué cambió en esta vuelta
 
@@ -21,9 +21,9 @@ Este recibo no se incluye en su propia lista.
 | archivo | bytes | sha256 |
 |---|---:|---|
 | `.github/workflows/gate.yml` | 1,323 | `6c4bd9a413e342e1eb0968614212ca934857cce554ffdc5403c16b414fff15ed` |
-| `.well-known/agent.json` | 10,389 | `fc5d795da0ffd7c9733ccd4824f9830e551b1881093d79eacc33907830cb5325` |
+| `.well-known/agent.json` | 10,510 | `281976e4bfad2edc4801bc5cb7371074b3f68a136f13e1a87bc9e56eba35d725` |
 | `AGENTS.md` | 3,766 | `d1350ec51fca2e9ab11ace77e9f23606d504429b62d8dd537388cad16f226a85` |
-| `README.md` | 3,925 | `0307589ad01ab14b8308a106925174c124c7696903bf576f9f5f27f2cb5b8ade` |
+| `README.md` | 4,025 | `ae2441c20fc9d1274abedfec20584435bb23de902486c60e02acae3943dce239` |
 | `assets/fonts/OFL.txt` | 4,398 | `0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7` |
 | `assets/fonts/ebg-400.woff2` | 18,764 | `f5f9e5b8ed340d78180baa70e2fe5e1c43bca3d8670fb594dbe1aea7f7379cc6` |
 | `assets/fonts/ebg-400i.woff2` | 19,392 | `1f985cd3ca1c68c1f635ca7f2d7a7a5677d0a61d9a222379e98c3859fa4ea76a` |
@@ -39,8 +39,8 @@ Este recibo no se incluye en su propia lista.
 | `en/index.html` | 32,307 | `512944bde414fda3ef5c7f64ebcd1a617726e4d21c62b2b5911cee1fb4b2663b` |
 | `i18n.json` | 8,768 | `1c6ec0564e06bf80eeec5dc7b8c1ba73dfd5643f5a143e25993309f599165460` |
 | `index.html` | 32,376 | `0c2004efe735c6f6b9ba5a26c3cd918d7efa70feb24f7334f6fc2cf2dfcf0c88` |
-| `llms.txt` | 5,008 | `da1e9d1ccf5fe607ace7369450899ce9f90c621f46764773f5176eb78badc4ff` |
-| `osw.json` | 9,793 | `1ff5ec7664b9b9dba4734e795a1c3fe3b7d41249c49629ae770ccb3f3f9fef34` |
+| `llms.txt` | 5,061 | `766697d74628aaf58ee888dd711f698c85cc7d8669634f7b8824a8ca1913e3de` |
+| `osw.json` | 9,914 | `0a50bda7fa633c1803a38ca16eb128d336382b34f013f20da226429f063f8456` |
 | `pt/index.html` | 32,612 | `abe867286419e52b0d144a3e0783e097b68f7b924fc601fe1b64c15bc8f34465` |
 | `schemas/osw.door.schema.json` | 2,313 | `aaa03970fba36c6ba6462e19b40a8e55b743f3ccacac353c1d378d0413301167` |
 | `schemas/osw.root.schema.json` | 4,372 | `bd3261169a512778927cf21a50ccc1e9fd45444882ec89351663bf77a32e7075` |
@@ -99,3 +99,5 @@ Las cuentas son informativas: WhatsApp responde 429 a bots y Buy Me a Coffee 403
 - `python3 scripts/check_static.py` → ok (3 páginas: sin CDN, rastreadores, cookies, fuentes remotas ni iframes).
 - Esquemas `osw.root/0.1` y `osw.door/0.1` → válidos.
 - Chromium 390×844 y 1280×800, con y sin JavaScript, movimiento reducido, en `/`, `/en/` y `/pt/`: 0 solicitudes a otros orígenes, 0 desbordes horizontales, ningún toque < 44 px; PLÆYR anterior/siguiente actualiza canal y enlace `?ch=N`; selector de idioma navega entre las tres.
+
+Aprobación: Yael Méndez, 2026-12-29 21:03 CST — «Make it live public when done». Fusión con commit de merge normal hacia `main`; `CNAME` y DNS sin tocar.

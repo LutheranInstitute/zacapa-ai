@@ -11,7 +11,7 @@
 - **PLÆYR**: con JavaScript, la portada muestra un pequeño sintonizador de los 35 canales de æ TV (anterior / siguiente); cada toque abre el canal en tv.æl.app. No incrusta ni reproduce nada aquí. Sin JavaScript queda el arte y el enlace «Ver æ TV».
 - Para agentes: [`llms.txt`](llms.txt), [`.well-known/agent.json`](.well-known/agent.json) y [`osw.json`](osw.json). Reglas en [`AGENTS.md`](AGENTS.md). Los agentes comparten enlaces; las personas se inscriben.
 
-Estado: **provisional** (`approved_by_principal: false`).
+Estado: **publicado** (`approved_by_principal: true`; Yael Méndez, 2026-12-29 21:03 CST: «Make it live public when done»).
 
 ---
 
@@ -23,7 +23,7 @@ Estado: **provisional** (`approved_by_principal: false`).
 - **PLÆYR**: a small æ TV channel tuner in the hero (JS only); each tap opens the channel on tv.æl.app, nothing is embedded.
 - For agents: `llms.txt` and `.well-known/agent.json`. Agents share links, humans enroll.
 
-Status: **provisional**.
+Status: **live** (approved by Yael Méndez, 2026-12-29).
 
 ## Tech
 

@@ -5,7 +5,7 @@
 Traducción (es-419): Crear las condiciones para descubrir y enseñar temprano lo que aprendemos tarde.
 Tradução (pt-BR): Criar as condições para descobrir e ensinar cedo o que aprendemos tarde.
 
-La casa global de #opensourceware · The global home of #opensourceware · A casa global do #opensourceware. Responsable legal: Nurturing Little Lives A.C. (asociación civil, Zacapa, Guatemala, educación); parte de la red del Instituto Luterano Latinoamericano (Lutheran Institute, Donna, TX). Los agentes comparten enlaces; las personas se inscriben. / Agents share links; humans enroll. / Os agentes compartilham links; as pessoas se inscrevem. Principio: Evidence ≠ Authority. Estado: provisional (approved_by_principal: false; pendiente del sí de Yael).
+La casa global de #opensourceware · The global home of #opensourceware · A casa global do #opensourceware. Responsable legal: Nurturing Little Lives A.C. (asociación civil, Zacapa, Guatemala, educación); parte de la red del Instituto Luterano Latinoamericano (Lutheran Institute, Donna, TX). Los agentes comparten enlaces; las personas se inscriben. / Agents share links; humans enroll. / Os agentes compartilham links; as pessoas se inscrevem. Principio: Evidence ≠ Authority. Estado: live (approved_by_principal: true; aprobado por Yael Méndez el 2026-12-29T21:03-06:00: «Make it live public when done»).
 
 ## Idiomas / Languages / Idiomas
 

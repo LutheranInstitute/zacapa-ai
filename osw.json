@@ -272,8 +272,11 @@
     "Ninguna URL sin 200 verificado el mismo día",
     "Solo Yael fusiona"
   ],
-  "status": "provisional",
-  "approved_by_principal": false,
+  "status": "live",
+  "approved_by_principal": true,
+  "approved_by": "Yael Méndez",
+  "approved_at": "2026-12-29T21:03-06:00",
+  "approval_quote": "Make it live public when done",
   "tags": [
     "#opensourceware"
   ]

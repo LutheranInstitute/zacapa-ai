@@ -2,8 +2,11 @@
   "schema": "ae.agent/0.1",
   "name": "zacapa.ai · la casa global de #opensourceware",
   "url": "https://zacapa.ai/",
-  "status": "provisional",
-  "approved_by_principal": false,
+  "status": "live",
+  "approved_by_principal": true,
+  "approved_by": "Yael Méndez",
+  "approved_at": "2026-12-29T21:03-06:00",
+  "approval_quote": "Make it live public when done",
   "mission_verbatim": "Create the conditions to discover and teach people early what we learn late.",
   "mission_translations": {
     "es-419": "Crear las condiciones para descubrir y enseñar temprano lo que aprendemos tarde.",
