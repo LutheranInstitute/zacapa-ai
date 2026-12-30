@@ -1,0 +1,18 @@
+{
+  "schema": "osw.door/0.1",
+  "id": "discover",
+  "order": 4,
+  "title_es": "discover",
+  "title_en": "discover",
+  "title_pt": "discover",
+  "subtitle_es": "órbita de enlaces",
+  "subtitle_en": "an orbit of links",
+  "subtitle_pt": "órbita de links",
+  "url": "https://tv.xn--l-3fa.app/discover/",
+  "display": "tv.æl.app/discover",
+  "owner": "hark:constructor",
+  "status": "live",
+  "verified_at": "2026-12-29T21:06:45-06:00",
+  "http_status": 200,
+  "notes": ""
+}

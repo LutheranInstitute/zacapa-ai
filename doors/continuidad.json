@@ -1,0 +1,18 @@
+{
+  "schema": "osw.door/0.1",
+  "id": "continuidad",
+  "order": 5,
+  "title_es": "continuidad",
+  "title_en": "continuity",
+  "title_pt": "continuidade",
+  "subtitle_es": "manifiesto verificable",
+  "subtitle_en": "a verifiable manifesto",
+  "subtitle_pt": "manifesto verificável",
+  "url": "https://github.com/LutheranInstitute/continuity",
+  "display": "LutheranInstitute/continuity",
+  "owner": "hark:constructor",
+  "status": "live",
+  "verified_at": "2026-12-29T21:06:45-06:00",
+  "http_status": 200,
+  "notes": ""
+}

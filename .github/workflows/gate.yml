@@ -1,0 +1,37 @@
+# Revisa cada PR. No despliega nada: GitHub Pages sirve main tal como está.
+name: gate
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Schemas
+        run: |
+          pip install --quiet jsonschema
+          python3 - <<'PY'
+          import glob, json, jsonschema
+          root = json.load(open("schemas/osw.root.schema.json"))
+          door = json.load(open("schemas/osw.door.schema.json"))
+          jsonschema.validate(json.load(open("osw.json")), root)
+          ids = json.load(open("osw.json"))["doors"]
+          for i in ids:
+              jsonschema.validate(json.load(open(f"doors/{i}.json")), door)
+          extra = sorted(set(p[6:-5] for p in glob.glob("doors/*.json")) - set(ids))
+          assert not extra, f"puertas fuera de osw.json: {extra}"
+          print("schemas ok:", len(ids), "puertas")
+          PY
+      - name: Build diff clean
+        run: python3 scripts/build.py --check
+      - name: No CDN / trackers / cookies
+        run: python3 scripts/check_static.py
+      - name: Links (puertas + inscripción)
+        run: python3 scripts/verify_links.py --all

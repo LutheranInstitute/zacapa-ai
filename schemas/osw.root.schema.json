@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zacapa.ai/schemas/osw.root.schema.json",
+  "title": "osw.root/0.1",
+  "description": "Índice máquina de zacapa.ai: misión, responsable legal, inscripción, cuentas y puertas.",
+  "type": "object",
+  "required": [
+    "schema",
+    "site",
+    "repo",
+    "mission_verbatim",
+    "mission_translations",
+    "languages",
+    "pages",
+    "principle",
+    "legal_steward",
+    "enrollment",
+    "licenses",
+    "doors",
+    "approved_by_principal"
+  ],
+  "properties": {
+    "schema": {
+      "const": "osw.root/0.1"
+    },
+    "site": {
+      "type": "string",
+      "pattern": "^https://"
+    },
+    "repo": {
+      "type": "string",
+      "pattern": "^https://github\\.com/"
+    },
+    "mission_verbatim": {
+      "const": "Create the conditions to discover and teach people early what we learn late."
+    },
+    "mission_translations": {
+      "type": "object",
+      "description": "Traducciones mostradas bajo la misión en inglés, rotuladas como traducción.",
+      "required": [
+        "es-419",
+        "pt-BR"
+      ],
+      "properties": {
+        "es-419": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pt-BR": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "languages": {
+      "const": [
+        "es-419",
+        "en",
+        "pt-BR"
+      ],
+      "description": "Una página por idioma: / (es-419, por defecto), /en/, /pt/."
+    },
+    "pages": {
+      "type": "object",
+      "required": [
+        "es-419",
+        "en",
+        "pt-BR",
+        "x-default"
+      ],
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^https://"
+      }
+    },
+    "principle": {
+      "const": "Evidence ≠ Authority"
+    },
+    "legal_steward": {
+      "type": "object",
+      "required": [
+        "name",
+        "location"
+      ],
+      "properties": {
+        "name": {
+          "const": "Nurturing Little Lives A.C."
+        },
+        "location": {
+          "type": "string"
+        }
+      }
+    },
+    "enrollment": {
+      "type": "object",
+      "required": [
+        "url",
+        "class_code",
+        "schedule",
+        "human_only",
+        "label_es",
+        "label_en",
+        "label_pt",
+        "schedule_note_es",
+        "schedule_note_en",
+        "schedule_note_pt"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^https://classroom\\.google\\.com/"
+        },
+        "class_code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "schedule": {
+          "type": "string"
+        },
+        "human_only": {
+          "const": true
+        }
+      }
+    },
+    "accounts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "kind",
+          "group",
+          "url"
+        ],
+        "properties": {
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          }
+        }
+      }
+    },
+    "licenses": {
+      "type": "object",
+      "required": [
+        "code",
+        "content"
+      ],
+      "properties": {
+        "code": {
+          "const": "MIT"
+        },
+        "content": {
+          "const": "CC BY 4.0"
+        }
+      }
+    },
+    "doors": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+      }
+    },
+    "approved_by_principal": {
+      "type": "boolean",
+      "description": "true solo con el sí explícito de Yael."
+    },
+    "approved_by": {
+      "type": "string",
+      "description": "Quién aprobó la publicación (solo Yael)."
+    },
+    "approved_at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?[+-]\\d{2}:\\d{2}$"
+    },
+    "approval_quote": {
+      "type": "string",
+      "description": "Las palabras de Yael, tal cual."
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "approved_by_principal": {
+            "const": true
+          }
+        },
+        "required": [
+          "approved_by_principal"
+        ]
+      },
+      "then": {
+        "required": [
+          "approved_by",
+          "approved_at",
+          "approval_quote"
+        ]
+      }
+    }
+  ]
+}
