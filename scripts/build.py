@@ -297,6 +297,7 @@ def page(osw, doors, i18n, tv, lang):
 <footer>
   <div class="wrap">
     <p class="prompt"><span class="g">&gt;_</span> {E(osw["motto_" + k])}</p>
+    <p class="ac" id="agent-connect"><span class="pill"><span class="lk" aria-hidden="true">⛓</span><b lang="en">Agent Connect</b></span><span class="sub">{E(T["ac_sub"])}</span></p>
     <ul class="machine" aria-label="{E(T["machine_label"])}">
       <li><a href="{A}llms.txt">llms.txt</a></li>
       <li><a href="{A}.well-known/agent.json">agent.json</a></li>

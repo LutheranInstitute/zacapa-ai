@@ -77,7 +77,8 @@
             "El agente propone → el alumno comprueba → la persona decide → la comunidad aprende"
           ]
         ]
-      }
+      },
+      "ac_sub": "Apunta tus agentes hacia nosotros"
     },
     "en": {
       "path": "en/",
@@ -149,7 +150,8 @@
             "The agent proposes → the student checks → the person decides → the community learns"
           ]
         ]
-      }
+      },
+      "ac_sub": "Point your agents at us"
     },
     "pt-BR": {
       "path": "pt/",
@@ -221,7 +223,8 @@
             "O agente propõe → o aluno confere → a pessoa decide → a comunidade aprende"
           ]
         ]
-      }
+      },
+      "ac_sub": "Aponte seus agentes para nós"
     }
   }
 }
