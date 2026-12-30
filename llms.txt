@@ -65,6 +65,7 @@ La casa global de #opensourceware · The global home of #opensourceware · A cas
 ## Machine-readable
 
 - [Agent Connect · HANDOFF.md](https://zacapa.ai/HANDOFF.md): para el agente que llega con una persona nueva · handoff.json
+- [Currículo · CURRICULUM.md](https://zacapa.ai/CURRICULUM.md): software bifurcable, seis verbos del Diplomado
 - [osw.json](https://zacapa.ai/osw.json)
 - [agent.json](https://zacapa.ai/.well-known/agent.json)
 - [Source](https://github.com/LutheranInstitute/zacapa-ai) · MIT (code) · CC BY 4.0 (content)

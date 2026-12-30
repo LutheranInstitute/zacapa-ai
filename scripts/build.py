@@ -400,6 +400,7 @@ def llms(osw, doors, tv):
     L += ["", "## Apoyo / Support / Apoio", "", f"- [{osw['support']['label_es']}]({osw['support']['url']})",
           "", "## Machine-readable", "",
           "- [Agent Connect · HANDOFF.md](https://zacapa.ai/HANDOFF.md): para el agente que llega con una persona nueva · handoff.json",
+          "- [Currículo · CURRICULUM.md](https://zacapa.ai/CURRICULUM.md): software bifurcable, seis verbos del Diplomado",
           f"- [osw.json]({osw['machine']['osw_json']})",
           f"- [agent.json]({osw['machine']['agent_json']})",
           f"- [Source]({osw['repo']}) · {osw['licenses']['code']} (code) · {osw['licenses']['content']} (content)", ""]
