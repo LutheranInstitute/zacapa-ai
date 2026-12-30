@@ -252,6 +252,16 @@ def page(osw, doors, i18n, tv, lang):
 
     red = next((d for d in doors if d["id"] == "red"), None)
     net_h = red["title_" + k] if red else "Red"
+    tg = T["taught"]
+    body += f'''
+    <section class="block" id="aprendido" aria-labelledby="h-taught">
+      <h2 class="h2" id="h-taught">{E(tg["h"])}</h2>
+      <p class="lede">{E(tg["lede"])}</p>
+      <ol class="taught">
+'''
+    for t, dd in tg["items"]:
+        body += f'        <li><b>{E(t)}</b><span>{E(dd)}</span></li>\n'
+    body += "      </ol>\n    </section>\n"
     body += f'''
     <section class="block" id="red" aria-labelledby="h-net">
       <h2 class="h2" id="h-net">{E(net_h)}</h2>

@@ -55,7 +55,29 @@
       "tv_ext": "Se abre en tv.æl.app · sin sonido hasta que tú lo pidas",
       "og_alt": "Póster Zacapa🛸ai en línea dorada: un ovni ilumina una clase al aire libre bajo una ceiba en el valle de Zacapa; un anciano lee y niños rodean un televisor.",
       "tv0_name": "Campus digital abierto",
-      "tv0_que": "Aprender y enseñar IA en lugares difíciles de alcanzar · desde el celular"
+      "tv0_que": "Aprender y enseñar IA en lugares difíciles de alcanzar · desde el celular",
+      "taught": {
+        "h": "Lo que hemos enseñado",
+        "lede": "El Diplomado en Transformación Digital, desde agosto de 2024, en español y desde el celular.",
+        "items": [
+          [
+            "2024–25 · Fundamentos",
+            "Fundamentos de ChatGPT · El arte del prompting · Productividad y creatividad · IA para la comunidad"
+          ],
+          [
+            "IA en audio",
+            "Escuchar, transcribir y producir con IA"
+          ],
+          [
+            "2026 · Nivelación agéntica",
+            "De conversar a dirigir agentes · Contexto e instrucciones (AGENTS.md) · Agentes con herramientas · Construir, revisar y enseñar desde el celular"
+          ],
+          [
+            "El ciclo",
+            "El agente propone → el alumno comprueba → la persona decide → la comunidad aprende"
+          ]
+        ]
+      }
     },
     "en": {
       "path": "en/",
@@ -105,7 +127,29 @@
       "tv_ext": "Opens on tv.æl.app · nothing plays here until you tap",
       "og_alt": "Zacapa🛸ai poster in gold line: a UFO lights an open-air class under a ceiba tree in the Zacapa valley; an elder reads and children sit around a TV.",
       "tv0_name": "Open digital campus",
-      "tv0_que": "Learning and teaching AI in hard-to-reach places · from your phone"
+      "tv0_que": "Learning and teaching AI in hard-to-reach places · from your phone",
+      "taught": {
+        "h": "What we have taught",
+        "lede": "The Digital Transformation Diploma, since August 2024, taught in Spanish and from the phone.",
+        "items": [
+          [
+            "2024–25 · Foundations",
+            "ChatGPT fundamentals · The art of prompting · Productivity and creativity · AI for the community"
+          ],
+          [
+            "AI in audio",
+            "Listening, transcribing and producing with AI"
+          ],
+          [
+            "2026 · Agentic leveling",
+            "From chatting to directing agents · Context and instructions (AGENTS.md) · Agents with tools · Build, review and teach from the phone"
+          ],
+          [
+            "The cycle",
+            "The agent proposes → the student checks → the person decides → the community learns"
+          ]
+        ]
+      }
     },
     "pt-BR": {
       "path": "pt/",
@@ -155,7 +199,29 @@
       "tv_ext": "Abre em tv.æl.app · nada toca aqui até você tocar",
       "og_alt": "Pôster Zacapa🛸ai em linha dourada: um óvni ilumina uma aula ao ar livre sob uma paineira no vale de Zacapa; um senhor lê e crianças rodeiam uma TV.",
       "tv0_name": "Campus digital aberto",
-      "tv0_que": "Aprender e ensinar IA em lugares de difícil acesso · pelo celular"
+      "tv0_que": "Aprender e ensinar IA em lugares de difícil acesso · pelo celular",
+      "taught": {
+        "h": "O que já ensinamos",
+        "lede": "O Diplomado em Transformação Digital, desde agosto de 2024, em espanhol e pelo celular.",
+        "items": [
+          [
+            "2024–25 · Fundamentos",
+            "Fundamentos do ChatGPT · A arte do prompting · Produtividade e criatividade · IA para a comunidade"
+          ],
+          [
+            "IA em áudio",
+            "Ouvir, transcrever e produzir com IA"
+          ],
+          [
+            "2026 · Nivelamento agêntico",
+            "De conversar a dirigir agentes · Contexto e instruções (AGENTS.md) · Agentes com ferramentas · Construir, revisar e ensinar pelo celular"
+          ],
+          [
+            "O ciclo",
+            "O agente propõe → o aluno confere → a pessoa decide → a comunidade aprende"
+          ]
+        ]
+      }
     }
   }
 }
