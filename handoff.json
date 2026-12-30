@@ -1,0 +1,57 @@
+{
+  "schema": "ae.handoff/0.1",
+  "name": "Agent Connect · Zacapa.ai",
+  "url": "https://zacapa.ai/HANDOFF.md",
+  "tagline": {
+    "en": "Point your agents at us",
+    "es": "Apunta tus agentes hacia nosotros",
+    "pt": "Aponte seus agentes para nós"
+  },
+  "for": "Any agent (Hark, ChatGPT/Codex, Claude, Hermes, OpenClaw, others) accompanying a person new to computers",
+  "language": "es",
+  "device": "phone-first",
+  "steps": [
+    {
+      "n": 1,
+      "do": "own email the person can open",
+      "secret": "person types it; agent never sees"
+    },
+    {
+      "n": 2,
+      "do": "link that email to the person's agent"
+    },
+    {
+      "n": 3,
+      "do": "join the Diplomado Classroom",
+      "url": "https://classroom.google.com/c/NzA3NjQyMTc1MzI2?cjc=fpbc3kw",
+      "code": "fpbc3kw"
+    },
+    {
+      "n": 4,
+      "do": "first GitHub repo with README; optional fork",
+      "url": "https://github.com/LutheranInstitute/zacapa-ai"
+    },
+    {
+      "n": 5,
+      "do": "cycle: agent proposes, person checks, person decides, community learns"
+    }
+  ],
+  "agent_may": [
+    "read site and repo",
+    "explain, translate, practice",
+    "fork and open a pull request when the person asks"
+  ],
+  "needs_person": [
+    "passwords and codes (typed by the person, never in chat)",
+    "payments: never; the class is not sold",
+    "publish, merge, Classroom posts: teacher only",
+    "grading: teacher only",
+    "no data about other students"
+  ],
+  "principle": "Evidence ≠ Authority",
+  "inheritance": {
+    "context": true,
+    "authority": false
+  },
+  "license": "CC BY 4.0"
+}
