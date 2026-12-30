@@ -24,6 +24,8 @@ TV_OPEN = "https://tv.xn--l-3fa.app/?ch="
 TV_REPO = "https://github.com/LutheranInstitute/ae-tv"
 LANG_KEY = {"es-419": "es", "en": "en", "pt-BR": "pt"}
 E = lambda s: html.escape(str(s), quote=True)
+import urllib.parse
+Q = lambda s: E(urllib.parse.quote(str(s), safe=""))
 
 
 # ---------------------------------------------------------------- datos
@@ -297,7 +299,7 @@ def page(osw, doors, i18n, tv, lang):
 <footer>
   <div class="wrap">
     <p class="prompt"><span class="g">&gt;_</span> {E(osw["motto_" + k])}</p>
-    <p class="ac" id="agent-connect"><a class="pill" href="{A}HANDOFF.md"><span class="lk" aria-hidden="true">⛓</span><b lang="en">Agent Connect</b></a><span class="sub">{E(T["ac_sub"])}</span></p>
+    <p class="ac" id="agent-connect"><a class="pill" href="{A}HANDOFF.md"><span class="lk" aria-hidden="true">⛓</span><b lang="en">Agent Connect</b></a><span class="sub">{E(T["ac_sub"])}</span><span class="acb" role="group" aria-label="{E(T["ac_btn_label"])}"><a href="https://chatgpt.com/?q={Q(T["ac_prompt"])}" rel="noopener" target="_blank">{E(T["ac_chatgpt"])}</a><a href="https://claude.ai/new?q={Q(T["ac_prompt"])}" rel="noopener" target="_blank">{E(T["ac_claude"])}</a><a href="https://wa.me/?text={Q(T["ac_share"])}" rel="noopener" target="_blank">{E(T["ac_whatsapp"])}</a></span></p>
     <ul class="machine" aria-label="{E(T["machine_label"])}">
       <li><a href="{A}llms.txt">llms.txt</a></li>
       <li><a href="{A}.well-known/agent.json">agent.json</a></li>

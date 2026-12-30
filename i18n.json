@@ -78,7 +78,13 @@
           ]
         ]
       },
-      "ac_sub": "Apunta tus agentes hacia nosotros"
+      "ac_sub": "Apunta tus agentes hacia nosotros",
+      "ac_btn_label": "Conecta tu asistente",
+      "ac_chatgpt": "Abrir en ChatGPT",
+      "ac_claude": "Abrir en Claude",
+      "ac_whatsapp": "Compartir por WhatsApp",
+      "ac_prompt": "Lee https://zacapa.ai/HANDOFF.md y guíame paso a paso. Soy nuevo en la computadora; mis contraseñas y códigos los escribo yo.",
+      "ac_share": "Un campus digital abierto para aprender IA desde el celular: https://zacapa.ai/ · Tu asistente de IA puede guiarte con https://zacapa.ai/HANDOFF.md"
     },
     "en": {
       "path": "en/",
@@ -151,7 +157,13 @@
           ]
         ]
       },
-      "ac_sub": "Point your agents at us"
+      "ac_sub": "Point your agents at us",
+      "ac_btn_label": "Connect your assistant",
+      "ac_chatgpt": "Open in ChatGPT",
+      "ac_claude": "Open in Claude",
+      "ac_whatsapp": "Share on WhatsApp",
+      "ac_prompt": "Read https://zacapa.ai/HANDOFF.md and guide me step by step. I'm new to computers; I type my own passwords and codes.",
+      "ac_share": "An open digital campus to learn AI from your phone: https://zacapa.ai/en/ · Your AI assistant can guide you with https://zacapa.ai/HANDOFF.md"
     },
     "pt-BR": {
       "path": "pt/",
@@ -224,7 +236,13 @@
           ]
         ]
       },
-      "ac_sub": "Aponte seus agentes para nós"
+      "ac_sub": "Aponte seus agentes para nós",
+      "ac_btn_label": "Conecte seu assistente",
+      "ac_chatgpt": "Abrir no ChatGPT",
+      "ac_claude": "Abrir no Claude",
+      "ac_whatsapp": "Compartilhar no WhatsApp",
+      "ac_prompt": "Leia https://zacapa.ai/HANDOFF.md e me guie passo a passo. Sou novo no computador; eu digito minhas senhas e códigos.",
+      "ac_share": "Um campus digital aberto para aprender IA pelo celular: https://zacapa.ai/pt/ · Seu assistente de IA pode te guiar com https://zacapa.ai/HANDOFF.md"
     }
   }
 }
