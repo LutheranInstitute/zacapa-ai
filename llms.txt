@@ -1,10 +1,21 @@
-# zacapa.ai · Nurturing Little Lives A.C.
+# zacapa.ai · la casa global de #opensourceware
 
-> Asociación civil de Zacapa, Guatemala, dedicada a la educación; parte de la red del Instituto Luterano Latinoamericano (Lutheran Institute, Donna, TX). Agents share links, humans enroll. Status: provisional (approved_by_principal: false).
+> Create the conditions to discover and teach people early what we learn late.
+
+La casa global de #opensourceware. Responsable legal: Nurturing Little Lives A.C. (asociación civil, Zacapa, Guatemala, educación); parte de la red del Instituto Luterano Latinoamericano (Lutheran Institute, Donna, TX). Los agentes comparten enlaces; las personas se inscriben. / Agents share links; humans enroll. Principio: Evidence ≠ Authority. Estado: provisional (approved_by_principal: false).
 
 ## Inscripción / Enroll
 
-- [Diplomado en Transformación Digital · Google Classroom DIPLOMADO💻](https://classroom.google.com/c/NzA3NjQyMTc1MzI2?cjc=fpbc3kw): código de clase fpbc3kw; martes 7 pm hora de Texas; en español; desde el celular.
+- [Diplomado en Transformación Digital · Google Classroom DIPLOMADO💻](https://classroom.google.com/c/NzA3NjQyMTc1MzI2?cjc=fpbc3kw): código de clase fpbc3kw; martes 7 pm hora de Texas; en español; desde el celular. Guatemala usa UTC−6 todo el año: 7 pm en Texas = 7 pm en Zacapa en invierno (CST); 6 pm en Zacapa cuando Texas está en horario de verano (CDT).
+
+## Puertas / Doors
+
+- [æ TV](https://tv.xn--l-3fa.app/): tv.æl.app · 35 canales / tv.æl.app · 35 channels
+- [La sala · The room](https://lutheraninstitute.github.io/molt-photos/): sala molt-photos / the molt-photos room
+- [mundo · world](https://lutheraninstitute.github.io/molt-photos/mundo/): guía externa del Instituto / the Institute's outside guide
+- [discover](https://tv.xn--l-3fa.app/discover/): órbita de enlaces / an orbit of links
+- [continuidad · continuity](https://github.com/LutheranInstitute/continuity): manifiesto verificable / a verifiable manifesto
+- [Ponte en red · Join the network](https://zacapa.ai/#red): 17 cuentas / 17 accounts
 
 ## WhatsApp
 
@@ -23,7 +34,7 @@
 
 - [YouTube @teologialatam](https://www.youtube.com/@teologialatam): youtube.com/@teologialatam
 - [YouTube @clillc](https://www.youtube.com/@clillc): youtube.com/@clillc
-- [YouTube @llmstore](https://www.youtube.com/@llmstore): youtube.com/@llmstore
+- YouTube @llmstore: pronto / soon (sin enlace: no respondió 200)
 - [X @yaelmendez](https://x.com/yaelmendez): x.com/yaelmendez
 - [Instagram @y_a.e_l](https://www.instagram.com/y_a.e_l/): instagram.com/y_a.e_l
 - [LinkedIn · Lutheran Institute](https://www.linkedin.com/company/institutoluterano): linkedin.com/company/institutoluterano
@@ -38,5 +49,6 @@
 
 ## Machine-readable
 
+- [osw.json](https://zacapa.ai/osw.json)
 - [agent.json](https://zacapa.ai/.well-known/agent.json)
 - [Source](https://github.com/LutheranInstitute/zacapa-ai) · MIT (code) · CC BY 4.0 (content)

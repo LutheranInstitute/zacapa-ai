@@ -1,0 +1,16 @@
+{
+  "schema": "osw.door/0.1",
+  "id": "ae-tv",
+  "order": 1,
+  "title_es": "æ TV",
+  "title_en": "æ TV",
+  "subtitle_es": "tv.æl.app · 35 canales",
+  "subtitle_en": "tv.æl.app · 35 channels",
+  "url": "https://tv.xn--l-3fa.app/",
+  "display": "tv.æl.app",
+  "owner": "hark:constructor",
+  "status": "live",
+  "verified_at": "2026-12-29T20:52:11-06:00",
+  "http_status": 200,
+  "notes": "La parrilla de æ TV; ?ch=N enlaza un canal."
+}

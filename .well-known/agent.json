@@ -1,17 +1,19 @@
 {
   "schema": "ae.agent/0.1",
-  "name": "zacapa.ai · Nurturing Little Lives A.C.",
+  "name": "zacapa.ai · la casa global de #opensourceware",
   "url": "https://zacapa.ai/",
   "status": "provisional",
   "approved_by_principal": false,
+  "mission_verbatim": "Create the conditions to discover and teach people early what we learn late.",
   "organization": {
     "name": "Nurturing Little Lives A.C.",
     "type": "asociación civil",
     "location": "Zacapa, Guatemala",
     "focus": "educación",
-    "network": "Instituto Luterano Latinoamericano (Lutheran Institute, Donna, TX) · ILL📲D🍊NNA🇺🇸"
+    "network": "Instituto Luterano Latinoamericano (Lutheran Institute, Donna, TX)"
   },
   "principle": "agents share links, humans enroll",
+  "evidence_principle": "Evidence ≠ Authority",
   "languages": [
     "es",
     "en"
@@ -25,10 +27,61 @@
     "course_id": "707642175326",
     "url": "https://classroom.google.com/c/NzA3NjQyMTc1MzI2?cjc=fpbc3kw",
     "schedule": "Martes 7 pm hora de Texas (America/Chicago)",
+    "schedule_note_en": "Guatemala is UTC−6 all year: 7 pm Texas = 7 pm Zacapa in winter (CST); 6 pm Zacapa while Texas is on daylight time (CDT).",
     "language": "es",
     "device": "celular / phone",
     "human_only": true
   },
+  "doors": [
+    {
+      "id": "ae-tv",
+      "title_es": "æ TV",
+      "title_en": "æ TV",
+      "url": "https://tv.xn--l-3fa.app/",
+      "status": "live",
+      "verified_at": "2026-12-29T20:52:11-06:00"
+    },
+    {
+      "id": "sala",
+      "title_es": "La sala",
+      "title_en": "The room",
+      "url": "https://lutheraninstitute.github.io/molt-photos/",
+      "status": "live",
+      "verified_at": "2026-12-29T20:52:11-06:00"
+    },
+    {
+      "id": "mundo",
+      "title_es": "mundo",
+      "title_en": "world",
+      "url": "https://lutheraninstitute.github.io/molt-photos/mundo/",
+      "status": "live",
+      "verified_at": "2026-12-29T20:52:11-06:00"
+    },
+    {
+      "id": "discover",
+      "title_es": "discover",
+      "title_en": "discover",
+      "url": "https://tv.xn--l-3fa.app/discover/",
+      "status": "live",
+      "verified_at": "2026-12-29T20:52:11-06:00"
+    },
+    {
+      "id": "continuidad",
+      "title_es": "continuidad",
+      "title_en": "continuity",
+      "url": "https://github.com/LutheranInstitute/continuity",
+      "status": "live",
+      "verified_at": "2026-12-29T20:52:11-06:00"
+    },
+    {
+      "id": "red",
+      "title_es": "Ponte en red",
+      "title_en": "Join the network",
+      "url": "https://zacapa.ai/#red",
+      "status": "live",
+      "verified_at": "2026-12-29T20:52:12-06:00"
+    }
+  ],
   "support": {
     "label_es": "☕ Apoya al Instituto",
     "url": "https://buymeacoffee.com/daollc"
@@ -102,7 +155,9 @@
       "kind": "youtube",
       "group": "social",
       "url": "https://www.youtube.com/@llmstore",
-      "description_es": "youtube.com/@llmstore"
+      "description_es": "youtube.com/@llmstore",
+      "status": "pronto",
+      "note": "HTTP 404 el 2026-12-29 (verify_links.py); se muestra sin enlace hasta que responda 200."
     },
     {
       "name": "X @yaelmendez",
@@ -170,6 +225,7 @@
     "content": "CC BY 4.0"
   },
   "source": "https://github.com/LutheranInstitute/zacapa-ai",
+  "index": "https://zacapa.ai/osw.json",
   "tags": [
     "#opensourceware"
   ]

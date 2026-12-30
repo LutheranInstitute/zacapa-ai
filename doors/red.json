@@ -1,0 +1,16 @@
+{
+  "schema": "osw.door/0.1",
+  "id": "red",
+  "order": 6,
+  "title_es": "Ponte en red",
+  "title_en": "Join the network",
+  "subtitle_es": "17 cuentas",
+  "subtitle_en": "17 accounts",
+  "url": "#red",
+  "display": "#red",
+  "owner": "hark:constructor",
+  "status": "live",
+  "verified_at": "2026-12-29T20:52:12-06:00",
+  "http_status": null,
+  "notes": "Ancla interna: se verifica que index.html tenga id=\"red\" y 17 cuentas."
+}

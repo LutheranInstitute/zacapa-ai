@@ -1,0 +1,209 @@
+{
+  "schema": "osw.root/0.1",
+  "site": "https://zacapa.ai/",
+  "name": "zacapa.ai · la casa global de #opensourceware",
+  "repo": "https://github.com/LutheranInstitute/zacapa-ai",
+  "mission_verbatim": "Create the conditions to discover and teach people early what we learn late.",
+  "tagline_es": "La casa global de #opensourceware",
+  "tagline_en": "The global home of #opensourceware",
+  "principle": "Evidence ≠ Authority",
+  "principle_es": "La evidencia informa; la persona decide.",
+  "principle_en": "Supervision informs; the human decides.",
+  "motto_es": "Los agentes comparten enlaces; las personas se inscriben.",
+  "motto_en": "Agents share links; humans enroll.",
+  "legal_steward": {
+    "name": "Nurturing Little Lives A.C.",
+    "short": "NLL",
+    "type": "asociación civil",
+    "location": "Zacapa, Guatemala",
+    "focus": "educación",
+    "network": "Instituto Luterano Latinoamericano (Lutheran Institute, Donna, TX)"
+  },
+  "languages": [
+    "es-419",
+    "en"
+  ],
+  "enrollment": {
+    "label_es": "Inscríbete en el Diplomado en Transformación Digital",
+    "label_en": "Enroll in the Diplomado en Transformación Digital",
+    "platform": "Google Classroom",
+    "class_name": "DIPLOMADO💻",
+    "class_code": "fpbc3kw",
+    "course_id": "707642175326",
+    "url": "https://classroom.google.com/c/NzA3NjQyMTc1MzI2?cjc=fpbc3kw",
+    "schedule": "Martes 7 pm hora de Texas (America/Chicago)",
+    "schedule_note_es": "Guatemala usa UTC−6 todo el año: 7 pm en Texas = 7 pm en Zacapa en invierno (CST); 6 pm en Zacapa cuando Texas está en horario de verano (CDT).",
+    "schedule_note_en": "Guatemala is UTC−6 all year: 7 pm Texas = 7 pm Zacapa in winter (CST); 6 pm Zacapa while Texas is on daylight time (CDT).",
+    "language": "es",
+    "device": "celular / phone",
+    "human_only": true
+  },
+  "support": {
+    "label_es": "☕ Apoya al Instituto",
+    "url": "https://buymeacoffee.com/daollc"
+  },
+  "accounts": [
+    {
+      "name": "#eLearnLATAM",
+      "kind": "whatsapp_group",
+      "group": "whatsapp",
+      "url": "https://chat.whatsapp.com/IBfCSjTAA3h6OlppM8mUzh",
+      "description_es": "Grupo de clase del Diplomado"
+    },
+    {
+      "name": "INSTITUTO",
+      "kind": "whatsapp_channel",
+      "group": "whatsapp",
+      "url": "https://whatsapp.com/channel/0029Vb8EIghJuyABUPq3ky0n",
+      "description_es": "Canal de WhatsApp del Instituto"
+    },
+    {
+      "name": "Comunidad Tech",
+      "kind": "whatsapp_group",
+      "group": "whatsapp",
+      "url": "https://chat.whatsapp.com/JrInHoMJ76r4xmXLNwva9r",
+      "description_es": "Grupo de WhatsApp"
+    },
+    {
+      "name": "Sede · Lutheran Institute",
+      "kind": "website",
+      "group": "web",
+      "url": "https://lutheraninstitute.github.io/",
+      "description_es": "lutheraninstitute.github.io"
+    },
+    {
+      "name": "Diplomado",
+      "kind": "website",
+      "group": "web",
+      "url": "https://lutheraninstitute.github.io/diplomado-agentico/",
+      "description_es": "Sitio del Diplomado"
+    },
+    {
+      "name": "Zacapa.ai Lab · ZACAPA.DAO",
+      "kind": "lab",
+      "group": "web",
+      "url": "https://lutheraninstitute.github.io/aeee-lab/lab/zacapa/v0/",
+      "description_es": "Laboratorio v0"
+    },
+    {
+      "name": "GitHub",
+      "kind": "code",
+      "group": "web",
+      "url": "https://github.com/LutheranInstitute",
+      "description_es": "github.com/LutheranInstitute"
+    },
+    {
+      "name": "YouTube @teologialatam",
+      "kind": "youtube",
+      "group": "social",
+      "url": "https://www.youtube.com/@teologialatam",
+      "description_es": "youtube.com/@teologialatam"
+    },
+    {
+      "name": "YouTube @clillc",
+      "kind": "youtube",
+      "group": "social",
+      "url": "https://www.youtube.com/@clillc",
+      "description_es": "youtube.com/@clillc"
+    },
+    {
+      "name": "YouTube @llmstore",
+      "kind": "youtube",
+      "group": "social",
+      "url": "https://www.youtube.com/@llmstore",
+      "description_es": "youtube.com/@llmstore",
+      "status": "pronto",
+      "note": "HTTP 404 el 2026-12-29 (verify_links.py); se muestra sin enlace hasta que responda 200."
+    },
+    {
+      "name": "X @yaelmendez",
+      "kind": "x",
+      "group": "social",
+      "url": "https://x.com/yaelmendez",
+      "description_es": "x.com/yaelmendez"
+    },
+    {
+      "name": "Instagram @y_a.e_l",
+      "kind": "instagram",
+      "group": "social",
+      "url": "https://www.instagram.com/y_a.e_l/",
+      "description_es": "instagram.com/y_a.e_l"
+    },
+    {
+      "name": "LinkedIn · Lutheran Institute",
+      "kind": "linkedin",
+      "group": "social",
+      "url": "https://www.linkedin.com/company/institutoluterano",
+      "description_es": "linkedin.com/company/institutoluterano"
+    },
+    {
+      "name": "Substack · privatecli",
+      "kind": "substack",
+      "group": "social",
+      "url": "https://privatecli.substack.com/",
+      "description_es": "privatecli.substack.com"
+    },
+    {
+      "name": "Tumblr · elearnlatam",
+      "kind": "tumblr",
+      "group": "social",
+      "url": "https://elearnlatam.tumblr.com/",
+      "description_es": "elearnlatam.tumblr.com"
+    },
+    {
+      "name": "cli.llc",
+      "kind": "estate",
+      "group": "social",
+      "url": "https://cli.llc/",
+      "description_es": "estate · #opensourceware"
+    },
+    {
+      "name": "Linktree · Neuromitosis",
+      "kind": "linktree",
+      "group": "social",
+      "url": "https://linktr.ee/Neuromitosis",
+      "description_es": "linktr.ee/Neuromitosis"
+    }
+  ],
+  "doors": [
+    "ae-tv",
+    "sala",
+    "mundo",
+    "discover",
+    "continuidad",
+    "red"
+  ],
+  "authority": {
+    "agents_may": [
+      "read",
+      "share links"
+    ],
+    "human_only": [
+      "enroll",
+      "pay",
+      "speak for the organization"
+    ]
+  },
+  "licenses": {
+    "code": "MIT",
+    "content": "CC BY 4.0",
+    "fonts": "EB Garamond · SIL OFL 1.1 (assets/fonts/OFL.txt)"
+  },
+  "machine": {
+    "llms_txt": "https://zacapa.ai/llms.txt",
+    "agent_json": "https://zacapa.ai/.well-known/agent.json",
+    "osw_json": "https://zacapa.ai/osw.json"
+  },
+  "rules": [
+    "Sin CDN, sin rastreadores, sin cookies",
+    "Funciona sin JavaScript",
+    "Nunca vender a estudiantes; sin enlaces de afiliado",
+    "Ninguna URL sin 200 verificado el mismo día",
+    "Solo Yael fusiona"
+  ],
+  "status": "provisional",
+  "approved_by_principal": false,
+  "tags": [
+    "#opensourceware"
+  ]
+}
