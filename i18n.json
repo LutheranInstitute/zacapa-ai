@@ -52,7 +52,8 @@
       "tv_prev": "Canal anterior",
       "tv_next": "Canal siguiente",
       "tv_ch": "Canal",
-      "tv_ext": "Se abre en tv.æl.app · sin sonido hasta que tú lo pidas"
+      "tv_ext": "Se abre en tv.æl.app · sin sonido hasta que tú lo pidas",
+      "og_alt": "Póster Zacapa🛸ai en línea dorada: un ovni ilumina una clase al aire libre bajo una ceiba en el valle de Zacapa; un anciano lee y niños rodean un televisor."
     },
     "en": {
       "path": "en/",
@@ -99,7 +100,8 @@
       "tv_prev": "Previous channel",
       "tv_next": "Next channel",
       "tv_ch": "Channel",
-      "tv_ext": "Opens on tv.æl.app · nothing plays here until you tap"
+      "tv_ext": "Opens on tv.æl.app · nothing plays here until you tap",
+      "og_alt": "Zacapa🛸ai poster in gold line: a UFO lights an open-air class under a ceiba tree in the Zacapa valley; an elder reads and children sit around a TV."
     },
     "pt-BR": {
       "path": "pt/",
@@ -146,7 +148,8 @@
       "tv_prev": "Canal anterior",
       "tv_next": "Próximo canal",
       "tv_ch": "Canal",
-      "tv_ext": "Abre em tv.æl.app · nada toca aqui até você tocar"
+      "tv_ext": "Abre em tv.æl.app · nada toca aqui até você tocar",
+      "og_alt": "Pôster Zacapa🛸ai em linha dourada: um óvni ilumina uma aula ao ar livre sob uma paineira no vale de Zacapa; um senhor lê e crianças rodeiam uma TV."
     }
   }
 }

@@ -103,8 +103,11 @@ def page(osw, doors, i18n, tv, lang):
         f'<meta property="og:url" content="{url_self}">',
         f'<meta property="og:title" content="{E(T["title"])}">',
         f'<meta property="og:description" content="{E(osw["mission_verbatim"])}">',
-        f'<meta property="og:image" content="{osw["site"]}assets/hero.jpg">',
-        f'<meta property="og:image:alt" content="{E(T["img_alt_short"])}">',
+        f'<meta property="og:image" content="{osw["site"]}assets/og-zacapa.jpg">',
+        '<meta property="og:image:width" content="720">', '<meta property="og:image:height" content="1280">',
+        f'<meta property="og:image:alt" content="{E(T["og_alt"])}">',
+        '<meta name="twitter:card" content="summary_large_image">',
+        f'<meta name="twitter:image" content="{osw["site"]}assets/og-zacapa.jpg">',
         f'<meta property="og:locale" content="{T["og_locale"]}">']
     for x in others:
         head.append(f'<meta property="og:locale:alternate" content="{i18n["langs"][x]["og_locale"]}">')
