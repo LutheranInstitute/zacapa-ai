@@ -32,8 +32,9 @@ def http_status(url, timeout=25):
 
 
 def anchor_ok(anchor):
-    html = (ROOT / "index.html").read_text(encoding="utf-8")
-    return f'id="{anchor[1:]}"' in html
+    pages = ["index.html", "en/index.html", "pt/index.html"]
+    return all(f'id="{anchor[1:]}"' in (ROOT / p).read_text(encoding="utf-8") for p in pages if (ROOT / p).exists()) \
+        and all((ROOT / p).exists() for p in pages)
 
 
 def now():

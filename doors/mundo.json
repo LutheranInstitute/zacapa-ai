@@ -4,13 +4,15 @@
   "order": 3,
   "title_es": "mundo",
   "title_en": "world",
+  "title_pt": "mundo",
   "subtitle_es": "guía externa del Instituto",
   "subtitle_en": "the Institute's outside guide",
+  "subtitle_pt": "guia externo do Instituto",
   "url": "https://lutheraninstitute.github.io/molt-photos/mundo/",
   "display": "molt-photos/mundo",
   "owner": "hark:constructor",
   "status": "live",
-  "verified_at": "2026-12-29T20:52:11-06:00",
+  "verified_at": "2026-12-29T21:06:45-06:00",
   "http_status": 200,
   "notes": ""
 }

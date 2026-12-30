@@ -2,20 +2,35 @@
 
 > Create the conditions to discover and teach people early what we learn late.
 
-La casa global de #opensourceware. Responsable legal: Nurturing Little Lives A.C. (asociación civil, Zacapa, Guatemala, educación); parte de la red del Instituto Luterano Latinoamericano (Lutheran Institute, Donna, TX). Los agentes comparten enlaces; las personas se inscriben. / Agents share links; humans enroll. Principio: Evidence ≠ Authority. Estado: provisional (approved_by_principal: false).
+Traducción (es-419): Crear las condiciones para descubrir y enseñar temprano lo que aprendemos tarde.
+Tradução (pt-BR): Criar as condições para descobrir e ensinar cedo o que aprendemos tarde.
 
-## Inscripción / Enroll
+La casa global de #opensourceware · The global home of #opensourceware · A casa global do #opensourceware. Responsable legal: Nurturing Little Lives A.C. (asociación civil, Zacapa, Guatemala, educación); parte de la red del Instituto Luterano Latinoamericano (Lutheran Institute, Donna, TX). Los agentes comparten enlaces; las personas se inscriben. / Agents share links; humans enroll. / Os agentes compartilham links; as pessoas se inscrevem. Principio: Evidence ≠ Authority. Estado: provisional (approved_by_principal: false; pendiente del sí de Yael).
+
+## Idiomas / Languages / Idiomas
+
+- [Español (por defecto)](https://zacapa.ai/) · es-419
+- [English](https://zacapa.ai/en/) · en
+- [Português (Brasil)](https://zacapa.ai/pt/) · pt-BR
+
+## Inscripción / Enroll / Inscrição
 
 - [Diplomado en Transformación Digital · Google Classroom DIPLOMADO💻](https://classroom.google.com/c/NzA3NjQyMTc1MzI2?cjc=fpbc3kw): código de clase fpbc3kw; martes 7 pm hora de Texas; en español; desde el celular. Guatemala usa UTC−6 todo el año: 7 pm en Texas = 7 pm en Zacapa en invierno (CST); 6 pm en Zacapa cuando Texas está en horario de verano (CDT).
+  - EN: Guatemala is UTC−6 all year: 7 pm Texas = 7 pm Zacapa in winter (CST); 6 pm Zacapa while Texas is on daylight time (CDT). The class is taught in Spanish.
+  - PT: A Guatemala fica em UTC−6 o ano todo: 19h no Texas são 19h em Zacapa no inverno (CST) e 18h em Zacapa quando o Texas está no horário de verão (CDT). No horário de Brasília (UTC−3): 22h com CST e 21h com CDT. As aulas são em espanhol.
 
-## Puertas / Doors
+## Puertas / Doors / Portas
 
-- [æ TV](https://tv.xn--l-3fa.app/): tv.æl.app · 35 canales / tv.æl.app · 35 channels
-- [La sala · The room](https://lutheraninstitute.github.io/molt-photos/): sala molt-photos / the molt-photos room
-- [mundo · world](https://lutheraninstitute.github.io/molt-photos/mundo/): guía externa del Instituto / the Institute's outside guide
-- [discover](https://tv.xn--l-3fa.app/discover/): órbita de enlaces / an orbit of links
-- [continuidad · continuity](https://github.com/LutheranInstitute/continuity): manifiesto verificable / a verifiable manifesto
-- [Ponte en red · Join the network](https://zacapa.ai/#red): 17 cuentas / 17 accounts
+- [æ TV](https://tv.xn--l-3fa.app/): tv.æl.app · 35 canales / tv.æl.app · 35 channels / tv.æl.app · 35 canais
+- [La sala · The room · A sala](https://lutheraninstitute.github.io/molt-photos/): sala molt-photos / the molt-photos room / a sala molt-photos
+- [mundo · world](https://lutheraninstitute.github.io/molt-photos/mundo/): guía externa del Instituto / the Institute's outside guide / guia externo do Instituto
+- [discover](https://tv.xn--l-3fa.app/discover/): órbita de enlaces / an orbit of links / órbita de links
+- [continuidad · continuity · continuidade](https://github.com/LutheranInstitute/continuity): manifiesto verificable / a verifiable manifesto / manifesto verificável
+- [Ponte en red · Get connected · Conecte-se](https://zacapa.ai/#red): 17 cuentas / 17 accounts / 17 contas
+
+## æ TV · PLÆYR
+
+- [æ TV](https://tv.xn--l-3fa.app/): 35 canales. El PLÆYR de la portada (solo con JavaScript) muestra el canal y lo abre en tv.æl.app con ?ch=N; no incrusta ni reproduce nada en zacapa.ai. Copia: [tv/canales.json](https://zacapa.ai/tv/canales.json) de https://tv.xn--l-3fa.app/canales.json (2026-12-29T21:06:23-06:00, sha256 c929c529265cf20d9c05ba01a273c8811d8e0042579fdbf2f05617602259d052).
 
 ## WhatsApp
 
@@ -34,7 +49,7 @@ La casa global de #opensourceware. Responsable legal: Nurturing Little Lives A.C
 
 - [YouTube @teologialatam](https://www.youtube.com/@teologialatam): youtube.com/@teologialatam
 - [YouTube @clillc](https://www.youtube.com/@clillc): youtube.com/@clillc
-- YouTube @llmstore: pronto / soon (sin enlace: no respondió 200)
+- YouTube @llmstore: pronto / soon / em breve (sin enlace: no respondió 200)
 - [X @yaelmendez](https://x.com/yaelmendez): x.com/yaelmendez
 - [Instagram @y_a.e_l](https://www.instagram.com/y_a.e_l/): instagram.com/y_a.e_l
 - [LinkedIn · Lutheran Institute](https://www.linkedin.com/company/institutoluterano): linkedin.com/company/institutoluterano
@@ -43,7 +58,7 @@ La casa global de #opensourceware. Responsable legal: Nurturing Little Lives A.C
 - [cli.llc](https://cli.llc/): estate · #opensourceware
 - [Linktree · Neuromitosis](https://linktr.ee/Neuromitosis): linktr.ee/Neuromitosis
 
-## Apoyo / Support
+## Apoyo / Support / Apoio
 
 - [☕ Apoya al Instituto](https://buymeacoffee.com/daollc)
 

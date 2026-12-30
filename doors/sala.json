@@ -4,13 +4,15 @@
   "order": 2,
   "title_es": "La sala",
   "title_en": "The room",
+  "title_pt": "A sala",
   "subtitle_es": "sala molt-photos",
   "subtitle_en": "the molt-photos room",
+  "subtitle_pt": "a sala molt-photos",
   "url": "https://lutheraninstitute.github.io/molt-photos/",
   "display": "molt-photos · GitHub Pages",
   "owner": "hark:constructor",
   "status": "live",
-  "verified_at": "2026-12-29T20:52:11-06:00",
+  "verified_at": "2026-12-29T21:06:44-06:00",
   "http_status": 200,
   "notes": "Servida por GitHub Pages; el dominio molt.photos no se anuncia (su DNS no está vivo)."
 }

@@ -7,6 +7,11 @@
 <meta name="description" content="La casa global de #opensourceware. Nurturing Little Lives A.C., Zacapa, Guatemala, red del Instituto Luterano Latinoamericano. Inscríbete en el Diplomado en Transformación Digital: en español, desde el celular.">
 <meta name="theme-color" content="#0E0E0C">
 <meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://zacapa.ai/">
+<link rel="alternate" hreflang="es-419" href="https://zacapa.ai/">
+<link rel="alternate" hreflang="en" href="https://zacapa.ai/en/">
+<link rel="alternate" hreflang="pt-BR" href="https://zacapa.ai/pt/">
+<link rel="alternate" hreflang="x-default" href="https://zacapa.ai/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://zacapa.ai/">
 <meta property="og:title" content="zacapa.ai · La casa global de #opensourceware">
@@ -15,6 +20,7 @@
 <meta property="og:image:alt" content="Dibujo de línea dorada: un anciano y un niño miran por un telescopio; una línea baja a un libro y a una red de celular, computadora y televisión.">
 <meta property="og:locale" content="es_419">
 <meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/ebg-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
@@ -47,10 +53,13 @@ a:hover{text-decoration-color:var(--gold)}
 .top .dot{color:var(--rule)}
 
 /* hero */
-.hero{display:grid;gap:0;padding-bottom:8px}
+.hero{display:grid;gap:0;padding-bottom:8px;grid-template-areas:"k" "a" "c"}
+.hero>.kicker{grid-area:k;margin:16px 0 12px}
+.hero>.art{grid-area:a}
+.hero>.copy{grid-area:c}
 .art{margin:0 -20px;position:relative}
 .art img{display:block;width:100%;height:auto;max-height:46svh;object-fit:cover;object-position:50% 30%}
-.art::after{content:"";position:absolute;inset:auto 0 0 0;height:72px;background:linear-gradient(to bottom,rgba(14,14,12,0),var(--ground))}
+.screen::after{content:"";position:absolute;inset:auto 0 0 0;height:72px;background:linear-gradient(to bottom,rgba(14,14,12,0),var(--ground))}
 .copy{padding:6px 0 0}
 .kicker{font:600 12px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 14px}
 .mission{font:400 clamp(34px,8.4vw,60px)/1.06 var(--serif);letter-spacing:-.01em;margin:0 0 18px;text-wrap:balance}
@@ -129,22 +138,62 @@ footer{margin-top:44px;border-top:1px solid var(--rule);padding:28px 0 calc(36px
 .fine{margin:18px 0 0;font-size:15.5px;line-height:1.5;color:var(--soft);max-width:46em}
 .fine p{margin:0 0 8px}
 
+/* language switch */
+.langs{display:flex;gap:4px;margin:0 0 0 auto;padding:0;list-style:none}
+.langs a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 10px;border:1px solid transparent;border-radius:999px;color:var(--soft);text-decoration:none;font:600 14px/1 var(--mono);letter-spacing:.08em}
+.langs a:hover{border-color:var(--rule);color:var(--ink)}
+.langs a[aria-current="page"]{border-color:var(--gold);color:var(--gold)}
+.tr{margin:-6px 0 18px;max-width:32em;font:italic 400 clamp(19px,4.2vw,24px)/1.3 var(--serif);color:var(--soft)}
+.tr .tr-l{display:block;margin:0 0 2px;font:600 11.5px/1.4 var(--mono);font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.enroll-note{margin:-6px 0 12px;font-size:16px;color:var(--soft);font-style:italic}
+
+/* PLÆYR (solo con JS; sin JS queda el arte y el enlace a æ TV) */
+.tvlink{margin:10px 0 0}
+.tvlink a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);font:600 15px/1 var(--mono);text-decoration:none}
+.tvlink a:hover{background:rgba(232,181,58,.12)}
+.screen{display:block;position:relative;color:inherit;text-decoration:none}
+.osd,.ctl,.tvx{display:none}
+.art.on{margin:12px 0 0}
+.art.on .screen::after{display:none}
+.art.on .screen{aspect-ratio:16/9;overflow:hidden;border:2px solid var(--gold);border-radius:14px;background:#000}
+.art.on .screen img{height:100%;max-height:none;object-fit:cover;object-position:50% 24%;opacity:.5;border-radius:0}
+.art.on .osd{display:block;position:absolute;inset:auto 0 0 0;padding:34px 14px 12px;background:linear-gradient(to bottom,rgba(14,14,12,0),rgba(14,14,12,.94) 52%)}
+.osd .num{display:block;font:600 12px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.osd .nm{display:block;font:700 clamp(20px,5vw,26px)/1.15 var(--serif);color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.osd .q{display:block;font-size:15px;line-height:1.3;color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.art.on .screen .pl{display:grid;position:absolute;top:10px;right:10px;width:44px;height:44px;place-items:center;border:1px solid var(--gold);border-radius:50%;background:rgba(14,14,12,.7);color:var(--gold);font:400 18px/1 var(--serif)}
+.screen .pl{display:none}
+.art.on .screen:hover{border-color:#F0C457}
+.art.on .ctl{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:8px;margin:8px 0 0}
+.ctl button{min-width:44px;min-height:44px;padding:0;border:1px solid var(--gold);border-radius:50%;background:transparent;color:var(--gold);font:600 16px/1 var(--mono);cursor:pointer}
+.ctl button:hover{background:rgba(232,181,58,.12)}
+.ctl .open{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 12px;border:1px solid var(--rule);border-radius:999px;color:var(--gold);font:600 14px/1.2 var(--mono);text-align:center;text-decoration:none}
+.ctl .open:hover{border-color:var(--gold)}
+.art.on .tvx{display:block;margin:6px 0 0;font:500 12.5px/1.4 var(--mono);color:var(--soft);letter-spacing:.03em}
+.art.on .tvlink{display:none}
+
+@media (max-width:959px){.art .tvlink{padding:0 20px}.art.on .tvlink{padding:0}}
+
 @media (min-width:640px){
   .doors{grid-template-columns:1fr 1fr}
   .links{grid-template-columns:1fr 1fr}
 }
 @media (min-width:960px){
   body{font-size:20px}
-  .hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px;align-items:start;padding-top:28px}
+  .hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:auto 1fr;grid-template-areas:"a k" "a c";column-gap:48px;row-gap:0;align-items:start;padding-top:28px}
+  .hero>.kicker{margin:24px 0 0}
   .art{margin:0;position:sticky;top:20px}
   .art img{max-height:none;border-radius:6px}
-  .art::after{display:none}
-  .copy{padding-top:24px}
+  .art.on{margin:0}
+  .screen::after{display:none}
+  .copy{padding-top:14px}
   .doors{grid-template-columns:repeat(3,1fr)}
   .links{grid-template-columns:repeat(3,1fr)}
 }
 @media (prefers-reduced-motion:no-preference){
   html{scroll-behavior:smooth}
+  .osd.flip{animation:flip .28s ease-out}
+  @keyframes flip{from{opacity:.15;transform:translateY(4px)}to{opacity:1;transform:none}}
   .door a,.links a,.machine a,.btn,.copy-btn{transition:border-color .2s,background-color .2s}
 }
 @media (forced-colors:active){
@@ -155,7 +204,7 @@ footer{margin-top:44px;border-top:1px solid var(--rule);padding:28px 0 calc(36px
 }
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Nurturing Little Lives A.C.","url":"https://zacapa.ai/","slogan":"Create the conditions to discover and teach people early what we learn late.","address":{"@type":"PostalAddress","addressLocality":"Zacapa","addressCountry":"GT"},"parentOrganization":{"@type":"EducationalOrganization","name":"Instituto Luterano Latinoamericano","url":"https://lutheraninstitute.github.io/"},"knowsLanguage":["es","en"]}
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Nurturing Little Lives A.C.","url":"https://zacapa.ai/","slogan":"Create the conditions to discover and teach people early what we learn late.","address":{"@type":"PostalAddress","addressLocality":"Zacapa","addressCountry":"GT"},"parentOrganization":{"@type":"EducationalOrganization","name":"Instituto Luterano Latinoamericano","url":"https://lutheraninstitute.github.io/"},"knowsLanguage":["es","en","pt"]}
 </script>
 </head>
 <body>
@@ -168,120 +217,139 @@ footer{margin-top:44px;border-top:1px solid var(--rule);padding:28px 0 calc(36px
     <span>Nurturing Little Lives A.C.</span>
     <span class="dot" aria-hidden="true">·</span>
     <span>Zacapa, GT</span>
+    <ul class="langs" aria-label="Idioma">
+      <li><a href="./" hreflang="es-419" lang="es-419" title="Español" aria-current="page">ES</a></li>
+      <li><a href="en/" hreflang="en" lang="en" title="English">EN</a></li>
+      <li><a href="pt/" hreflang="pt-BR" lang="pt-BR" title="Português">PT</a></li>
+    </ul>
   </div>
 </header>
 
 <main id="main">
   <div class="wrap">
     <div class="hero">
-      <figure class="art">
-        <picture>
-          <source type="image/webp" srcset="assets/hero.webp">
-          <img src="assets/hero.jpg" width="640" height="975" alt="Dibujo de línea dorada: un anciano y un niño miran juntos por un telescopio hacia las estrellas; una sola línea baja a un libro abierto y se ramifica en una red hacia un celular, una computadora y una televisión." fetchpriority="high" decoding="async">
-        </picture>
+      <p class="kicker">#opensourceware · OSW</p>
+      <figure class="art" id="tv" aria-label="PLÆYR · canales de æ TV" data-base="https://tv.xn--l-3fa.app/?ch=" data-ch="Canal" data-open="Abrir en æ TV">
+        <a class="screen" id="tv-screen">
+          <picture>
+            <source type="image/webp" srcset="assets/hero.webp">
+            <img src="assets/hero.jpg" width="640" height="975" alt="Dibujo de línea dorada: un anciano y un niño miran juntos por un telescopio hacia las estrellas; una sola línea baja a un libro abierto y se ramifica en una red hacia un celular, una computadora y una televisión." fetchpriority="high" decoding="async">
+          </picture>
+          <span class="osd" id="tv-osd" aria-live="polite">
+            <span class="num" id="tv-num">Canal 01 / 35 · PORTADA</span>
+            <span class="nm" id="tv-nm">🦞 Why the lobster emojis?</span>
+            <span class="q" id="tv-q">CLI🏪LLC · la portada, en autoplay sin sonido</span>
+          </span>
+          <span class="pl" aria-hidden="true">▶</span>
+        </a>
+        <div class="ctl">
+          <button type="button" id="tv-prev" aria-label="Canal anterior">◀</button>
+          <a class="open" id="tv-open" href="https://tv.xn--l-3fa.app/?ch=1">Abrir en æ TV ↗</a>
+          <button type="button" id="tv-next" aria-label="Canal siguiente">▶</button>
+        </div>
+        <p class="tvx">Se abre en tv.æl.app · sin sonido hasta que tú lo pidas</p>
+        <p class="tvlink"><a href="https://tv.xn--l-3fa.app/">Ver æ TV →</a></p>
       </figure>
 
       <div class="copy">
-        <p class="kicker">#opensourceware · OSW</p>
         <h1 class="mission" lang="en">
           <span>Create the conditions to discover</span>
           <span>and teach people early</span>
           <em>what we learn late.</em>
         </h1>
+        <p class="tr" lang="es-419"><span class="tr-l">Traducción</span>Crear las condiciones para descubrir y enseñar temprano lo que aprendemos tarde.</p>
         <p class="home-line">La casa global de <span class="tag">#opensourceware</span></p>
         <p class="sub">Desde Zacapa, Guatemala, educación abierta para quien quiera aprender: en español, desde el celular, con el código a la vista.</p>
-        <p class="sub en" lang="en">The global home of #opensourceware. Open education from Zacapa, Guatemala: in Spanish, from your phone, with the code in the open.</p>
         <p class="steward">Nurturing Little Lives A.C. · asociación civil · red del Instituto Luterano Latinoamericano</p>
 
         <div class="enroll" id="inscribete" aria-labelledby="h-enroll">
-          <h2 id="h-enroll" class="kicker" style="margin-bottom:12px">Diplomado en Transformación Digital</h2>
+          <h2 id="h-enroll" class="kicker" style="margin-bottom:12px" lang="es">Diplomado en Transformación Digital</h2>
           <a class="btn" href="https://classroom.google.com/c/NzA3NjQyMTc1MzI2?cjc=fpbc3kw" rel="noopener">
             <b>Inscríbete</b>
-            <small lang="en">Enroll · Google Classroom</small>
+            <small>Google Classroom</small>
           </a>
           <div class="code">
-            <div><span>Código de la clase · <span lang="en">class code</span></span><b id="code">fpbc3kw</b></div>
-            <button class="copy-btn" id="copy" type="button" hidden>Copiar código</button>
+            <div><span>Código de la clase</span><b id="code">fpbc3kw</b></div>
+            <button class="copy-btn" id="copy" type="button" data-done="Copiado ✓" hidden>Copiar código</button>
           </div>
           <ul class="facts">
             <li><span class="ic" aria-hidden="true">💻</span><span>Google Classroom · DIPLOMADO💻</span></li>
-            <li><span class="ic" aria-hidden="true">🗓️</span><span>Martes 7 pm, hora de Texas <span class="en" lang="en">· Tuesdays 7 pm Texas time</span></span></li>
-            <li><span class="ic" aria-hidden="true">🗣️</span><span>En español <span class="en" lang="en">· taught in Spanish</span></span></li>
-            <li><span class="ic" aria-hidden="true">📱</span><span>Desde el celular <span class="en" lang="en">· from your phone</span></span></li>
+            <li><span class="ic" aria-hidden="true">🗓️</span><span>Martes 7 pm, hora de Texas</span></li>
+            <li><span class="ic" aria-hidden="true">🗣️</span><span>En español</span></li>
+            <li><span class="ic" aria-hidden="true">📱</span><span>Desde el celular</span></li>
           </ul>
-          <p class="tz">Guatemala usa UTC−6 todo el año: 7 pm en Texas son 7 pm en Zacapa en invierno (CST) y 6 pm en Zacapa cuando Texas está en horario de verano (CDT).
-            <span class="en" lang="en">Guatemala is UTC−6 all year: 7 pm Texas is 7 pm in Zacapa in winter (CST), and 6 pm in Zacapa while Texas is on daylight time (CDT).</span></p>
+          <p class="tz">Guatemala usa UTC−6 todo el año: 7 pm en Texas = 7 pm en Zacapa en invierno (CST); 6 pm en Zacapa cuando Texas está en horario de verano (CDT).</p>
         </div>
       </div>
     </div>
 
     <section class="block" id="puertas" aria-labelledby="h-doors">
-      <h2 class="h2" id="h-doors">Seis puertas <span class="en" lang="en">Six doors</span></h2>
-      <p class="lede">Cada puerta es un enlace normal, verificado el mismo día. <span lang="en">Each door is a plain link, checked the same day.</span></p>
+      <h2 class="h2" id="h-doors">Seis puertas</h2>
+      <p class="lede">Cada puerta es un enlace normal, verificado el mismo día.</p>
       <ol class="doors">
         <li class="door"><a href="https://tv.xn--l-3fa.app/" rel="noopener">
           <span class="n" aria-hidden="true">01</span>
           <span class="t">æ TV</span>
-          <span class="s">35 canales <span class="en" lang="en">35 channels</span></span>
+          <span class="s">tv.æl.app · 35 canales</span>
           <span class="host">tv.æl.app</span>
           <span class="go" aria-hidden="true">→</span></a></li>
         <li class="door"><a href="https://lutheraninstitute.github.io/molt-photos/" rel="noopener">
           <span class="n" aria-hidden="true">02</span>
-          <span class="t">La sala <span class="en" lang="en">the room</span></span>
-          <span class="s">sala molt-photos <span class="en" lang="en">the molt-photos room</span></span>
+          <span class="t">La sala</span>
+          <span class="s">sala molt-photos</span>
           <span class="host">molt-photos · GitHub Pages</span>
           <span class="go" aria-hidden="true">→</span></a></li>
         <li class="door"><a href="https://lutheraninstitute.github.io/molt-photos/mundo/" rel="noopener">
           <span class="n" aria-hidden="true">03</span>
-          <span class="t">mundo <span class="en" lang="en">world</span></span>
-          <span class="s">guía externa del Instituto <span class="en" lang="en">the Institute's outside guide</span></span>
+          <span class="t">mundo</span>
+          <span class="s">guía externa del Instituto</span>
           <span class="host">molt-photos/mundo</span>
           <span class="go" aria-hidden="true">→</span></a></li>
         <li class="door"><a href="https://tv.xn--l-3fa.app/discover/" rel="noopener">
           <span class="n" aria-hidden="true">04</span>
           <span class="t">discover</span>
-          <span class="s">órbita de enlaces <span class="en" lang="en">an orbit of links</span></span>
+          <span class="s">órbita de enlaces</span>
           <span class="host">tv.æl.app/discover</span>
           <span class="go" aria-hidden="true">→</span></a></li>
         <li class="door"><a href="https://github.com/LutheranInstitute/continuity" rel="noopener">
           <span class="n" aria-hidden="true">05</span>
-          <span class="t">continuidad <span class="en" lang="en">continuity</span></span>
-          <span class="s">manifiesto verificable <span class="en" lang="en">a verifiable manifesto</span></span>
+          <span class="t">continuidad</span>
+          <span class="s">manifiesto verificable</span>
           <span class="host">LutheranInstitute/continuity</span>
           <span class="go" aria-hidden="true">→</span></a></li>
         <li class="door"><a href="#red">
           <span class="n" aria-hidden="true">06</span>
-          <span class="t">Ponte en red <span class="en" lang="en">join</span></span>
-          <span class="s">17 cuentas <span class="en" lang="en">17 accounts</span></span>
+          <span class="t">Ponte en red</span>
+          <span class="s">17 cuentas</span>
           <span class="host">#red</span>
           <span class="go" aria-hidden="true">↓</span></a></li>
       </ol>
     </section>
 
     <section class="block" id="red" aria-labelledby="h-net">
-      <h2 class="h2" id="h-net">Ponte en red <span class="en" lang="en">Join the network</span></h2>
-      <p class="lede">Todas nuestras expresiones y cuentas. <span lang="en">All our expressions and accounts.</span></p>
+      <h2 class="h2" id="h-net">Ponte en red</h2>
+      <p class="lede">Todas nuestras expresiones y cuentas.</p>
 
       <p class="grp">WhatsApp</p>
       <ul class="links">
-        <li><a href="https://chat.whatsapp.com/IBfCSjTAA3h6OlppM8mUzh" rel="noopener"><span class="ic" aria-hidden="true">💬</span><span class="t"><b>#eLearnLATAM</b><span class="d">Grupo de clase del Diplomado · <span lang="en">class group</span></span></span></a></li>
-        <li><a href="https://whatsapp.com/channel/0029Vb8EIghJuyABUPq3ky0n" rel="noopener"><span class="ic" aria-hidden="true">📣</span><span class="t"><b>INSTITUTO</b><span class="d">Canal de WhatsApp del Instituto · <span lang="en">channel</span></span></span></a></li>
-        <li><a href="https://chat.whatsapp.com/JrInHoMJ76r4xmXLNwva9r" rel="noopener"><span class="ic" aria-hidden="true">🏗️</span><span class="t"><b>Comunidad Tech</b><span class="d">Grupo de WhatsApp · <span lang="en">group</span></span></span></a></li>
+        <li><a href="https://chat.whatsapp.com/IBfCSjTAA3h6OlppM8mUzh" rel="noopener"><span class="ic" aria-hidden="true">💬</span><span class="t"><b>#eLearnLATAM</b><span class="d">Grupo de clase del Diplomado</span></span></a></li>
+        <li><a href="https://whatsapp.com/channel/0029Vb8EIghJuyABUPq3ky0n" rel="noopener"><span class="ic" aria-hidden="true">📣</span><span class="t"><b>INSTITUTO</b><span class="d">Canal de WhatsApp del Instituto</span></span></a></li>
+        <li><a href="https://chat.whatsapp.com/JrInHoMJ76r4xmXLNwva9r" rel="noopener"><span class="ic" aria-hidden="true">🏗️</span><span class="t"><b>Comunidad Tech</b><span class="d">Grupo de WhatsApp</span></span></a></li>
       </ul>
 
-      <p class="grp">Instituto · <span lang="en">Institute</span></p>
+      <p class="grp">Instituto</p>
       <ul class="links">
         <li><a href="https://lutheraninstitute.github.io/" rel="noopener"><span class="ic" aria-hidden="true">🏛️</span><span class="t"><b>Sede · Lutheran Institute</b><span class="d">lutheraninstitute.github.io</span></span></a></li>
-        <li><a href="https://lutheraninstitute.github.io/diplomado-agentico/" rel="noopener"><span class="ic" aria-hidden="true">🎓</span><span class="t"><b>Diplomado</b><span class="d">Sitio del Diplomado · <span lang="en">website</span></span></span></a></li>
-        <li><a href="https://lutheraninstitute.github.io/aeee-lab/lab/zacapa/v0/" rel="noopener"><span class="ic" aria-hidden="true">🗺️</span><span class="t"><b>Zacapa.ai Lab · ZACAPA.DAO</b><span class="d">Laboratorio v0 · <span lang="en">lab v0</span></span></span></a></li>
+        <li><a href="https://lutheraninstitute.github.io/diplomado-agentico/" rel="noopener"><span class="ic" aria-hidden="true">🎓</span><span class="t"><b>Diplomado</b><span class="d">Sitio del Diplomado</span></span></a></li>
+        <li><a href="https://lutheraninstitute.github.io/aeee-lab/lab/zacapa/v0/" rel="noopener"><span class="ic" aria-hidden="true">🗺️</span><span class="t"><b>Zacapa.ai Lab · ZACAPA.DAO</b><span class="d">Laboratorio v0</span></span></a></li>
         <li><a href="https://github.com/LutheranInstitute" rel="noopener"><span class="ic" aria-hidden="true">⌨️</span><span class="t"><b>GitHub</b><span class="d">github.com/LutheranInstitute</span></span></a></li>
       </ul>
 
-      <p class="grp">Redes · <span lang="en">Social</span></p>
+      <p class="grp">Redes</p>
       <ul class="links">
         <li><a href="https://www.youtube.com/@teologialatam" rel="noopener"><span class="ic" aria-hidden="true">▶️</span><span class="t"><b>YouTube @teologialatam</b><span class="d">youtube.com/@teologialatam</span></span></a></li>
         <li><a href="https://www.youtube.com/@clillc" rel="noopener"><span class="ic" aria-hidden="true">▶️</span><span class="t"><b>YouTube @clillc</b><span class="d">youtube.com/@clillc</span></span></a></li>
-        <li><span class="soon"><span class="ic" aria-hidden="true">▶️</span><span class="t"><b>YouTube @llmstore</b><span class="d">pronto · <span lang="en">soon</span></span></span></span></li>
+        <li><span class="soon"><span class="ic" aria-hidden="true">▶️</span><span class="t"><b>YouTube @llmstore</b><span class="d">pronto</span></span></span></li>
         <li><a href="https://x.com/yaelmendez" rel="noopener"><span class="ic" aria-hidden="true">𝕏</span><span class="t"><b>X @yaelmendez</b><span class="d">x.com/yaelmendez</span></span></a></li>
         <li><a href="https://www.instagram.com/y_a.e_l/" rel="noopener"><span class="ic" aria-hidden="true">📷</span><span class="t"><b>Instagram @y_a.e_l</b><span class="d">instagram.com/y_a.e_l</span></span></a></li>
         <li><a href="https://www.linkedin.com/company/institutoluterano" rel="noopener"><span class="ic" aria-hidden="true">💼</span><span class="t"><b>LinkedIn · Lutheran Institute</b><span class="d">linkedin.com/company/institutoluterano</span></span></a></li>
@@ -292,13 +360,13 @@ footer{margin-top:44px;border-top:1px solid var(--rule);padding:28px 0 calc(36px
       </ul>
 
       <ul class="links support">
-        <li><a href="https://buymeacoffee.com/daollc" rel="noopener"><span class="ic" aria-hidden="true">☕</span><span class="t"><b>Apoya al Instituto</b><span class="d">Voluntario; la clase no se cobra a estudiantes · <span lang="en">optional; students are never charged</span></span></span></a></li>
+        <li><a href="https://buymeacoffee.com/daollc" rel="noopener"><span class="ic" aria-hidden="true">☕</span><span class="t"><b>Apoya al Instituto</b><span class="d">Voluntario; la clase no se cobra a estudiantes</span></span></a></li>
       </ul>
     </section>
 
     <section class="principle" aria-label="Principio">
       <p lang="en">Evidence <span class="eq">≠</span> Authority</p>
-      <p style="font-size:.8em;margin-top:6px">La evidencia informa; la persona decide. <span class="en" lang="en">Supervision informs; the human decides.</span></p>
+      <p style="font-size:.8em;margin-top:6px">La evidencia informa; la persona decide.</p>
     </section>
   </div>
 </main>
@@ -306,31 +374,54 @@ footer{margin-top:44px;border-top:1px solid var(--rule);padding:28px 0 calc(36px
 <footer>
   <div class="wrap">
     <p class="prompt"><span class="g">&gt;_</span> Los agentes comparten enlaces; las personas se inscriben.</p>
-    <p class="prompt-en" lang="en">Agents share links; humans enroll.</p>
     <ul class="machine" aria-label="Para agentes">
       <li><a href="llms.txt">llms.txt</a></li>
       <li><a href=".well-known/agent.json">agent.json</a></li>
       <li><a href="osw.json">osw.json</a></li>
-      <li><a href="https://github.com/LutheranInstitute/zacapa-ai" rel="noopener">código · source</a></li>
+      <li><a href="https://github.com/LutheranInstitute/zacapa-ai" rel="noopener">código</a></li>
     </ul>
     <div class="fine">
-      <p>Código MIT · contenido CC BY 4.0 · <span lang="en">code MIT · content CC BY 4.0</span>. #opensourceware.</p>
+      <p>Código MIT · contenido CC BY 4.0. #opensourceware.</p>
       <p>Arte: línea dorada OSW gold, #opensourceware (CC BY 4.0). Tipografía: EB Garamond, The EB Garamond Project Authors, <a href="assets/fonts/OFL.txt">SIL Open Font License 1.1</a>. Sin cookies, sin rastreadores, sin recursos de terceros.</p>
       <p>Nurturing Little Lives A.C. · Zacapa, Guatemala · red del Instituto Luterano Latinoamericano.</p>
     </div>
   </div>
 </footer>
 
+<script type="application/json" id="canales">[[1,"🦞","Why the lobster emojis?","PORTADA","CLI🏪LLC · la portada, en autoplay sin sonido","embed"],[2,"📺","PLÆYR · Enquiridión","CINE","Teología.ai · cuatro películas 9:16 selladas","embed"],[3,"🎬","PLÆYR","CINE","Rust × WASM dibuja cada píxel","embed"],[4,"🏙️","æCiudad · Seúl","CINE","Ciudades por receta en Rust/WASM","embed"],[5,"🧠","æArc · el vado","CINE","Agentes con autoridad æ0–æ3 y recibos","embed"],[6,"📜","ScrollGenius 3000","CINE","Teleprompter para la voz de los films 9:16","embed"],[7,"📻","MPR News","RADIO","Minnesota Public Radio · KNOW 91.1","audio"],[8,"🎸","The Current","RADIO","Minnesota Public Radio · KCMP 89.3","audio"],[9,"🎻","YourClassical MPR","RADIO","Minnesota Public Radio · clásica","audio"],[10,"📻","NPR · Texas Public Radio","RADIO","KSTX · radio en vivo","audio"],[11,"📟","PÆGR Holomesh","PÆGR","Pager 4D OpenSourceWare, sin GPU","embed"],[12,"📟","PÆGR Sideways","PÆGR","Gira un teléfono viejo y ponlo a trabajar","embed"],[13,"😊","æ.store","SÍMBOLOS","Rosetta Unicode del registro de emoji Æ","embed"],[14,"🗣️","Neuromitosis · Voz","SÍMBOLOS","La voz para Unicode","embed"],[15,"🏛️","Algebræ","SÍMBOLOS","El Álgebra de Yael · siete estructuras","embed"],[16,"📦","llm.store","ESTÁNDARES","Agentes .llm llm/1 firmados con OMS","embed"],[17,"🧿","æ ontology","ESTÁNDARES","El hub æ://: mundos, principios, relaciones","embed"],[18,"📐","Design Viewport","ESTÁNDARES","La pantalla manda: el recetario Diva","embed"],[19,"🧿","NEUROMITOSIS","CASA","La puerta de entrada pública a æ Home","embed"],[20,"🧩","æ Advent","CASA","12 días · 24 estrellas · acertijos de computación","embed"],[21,"🛸","æ Studio","CASA","El estudio de Yæl Méndez · the æ boy","embed"],[22,"⚙️","Agentic Environments","CASA","Haz tuyo tu entorno · cabina de skills æ","embed"],[23,"🎬","Film Reel 001 · Abre el taller","CINE","#OSW · 90 s · Neuromitosis · filmreel.llm","embed"],[24,"🌊","FRONTIER 001 · La fábrica que aprende","CINE","38 segundos · voz wæsm · oleaje desde 0:00 · #OSW","embed"],[25,"📟","VÆWPORT 002 · La cabina que se duplica","CINE","32 segundos · voz wæsm · #OSW","embed"],[26,"🔬","æ://space · Atlas 4D","PÆGR","PLÆYR · atlas interactivo Rust/WASM · 102 direcciones","embed"],[27,"🪽","Teknium 2026 · Hermes Agent","PÆGR","Caso de estudio independiente · Atlas 4D · 64 lanzamientos y sus fuentes","embed"],[28,"✈️","Fleet Connect","OPENAI SITES","Ensayo de tres rutas y una sola autorización humana.","embed"],[29,"🎥","PLÆYR · Cámara × Tiempo","OPENAI SITES","Explora cómo la cámara y el tiempo cambian un plano.","embed"],[30,"🎛️","PLÆYR · Estándares","OPENAI SITES","Estándares para innovar con PLÆYR.","embed"],[31,"📟","Grææn · Receipt 001","OPENAI SITES","Un recibo verificable dentro del pæger.","embed"],[32,"æ","æ Studio · Agentic Environments","OPENAI SITES","Entrada pública de æ Studio y su fábrica de estaciones.","embed"],[33,"🟡","OPENAI","OPENAI SITES","æ Studio · Agentic Environments · Many agents. One principal.","embed"],[34,"🎬","Zacapa.ai · Zacapamericana","CINE","Siete episodios · Atlántico, Shenzhen, Tokio, Santorini, Coronado, Chicago y regreso a Zacapa · Tiny Voca LATAM","embed"],[35,"🌎","mundo · guía del Instituto","INSTITUTO","Señales públicas en español · cada una abre solo cuando tocás · fuera de la sala","embed"]]</script>
 <script>
 (function(){
   var b=document.getElementById("copy"),c=document.getElementById("code");
-  if(!b||!c||!navigator.clipboard)return;
-  b.hidden=false;
-  b.addEventListener("click",function(){
-    navigator.clipboard.writeText(c.textContent.trim()).then(function(){
-      b.textContent="Copiado ✓";setTimeout(function(){b.textContent="Copiar código"},2000);
+  if(b&&c&&navigator.clipboard){
+    var t0=b.textContent;b.hidden=false;
+    b.addEventListener("click",function(){
+      navigator.clipboard.writeText(c.textContent.trim()).then(function(){
+        b.textContent=b.getAttribute("data-done");setTimeout(function(){b.textContent=t0},2000);
+      });
     });
+  }
+  var f=document.getElementById("tv"),d=document.getElementById("canales"),C;
+  if(!f||!d)return;
+  try{C=JSON.parse(d.textContent)}catch(e){return}
+  if(!C.length)return;
+  var $=function(i){return document.getElementById(i)},s=$("tv-screen"),o=$("tv-open"),osd=$("tv-osd"),i=0;
+  var base=f.getAttribute("data-base"),lab=f.getAttribute("data-ch"),op=f.getAttribute("data-open");
+  function pad(n){return n<10?"0"+n:""+n}
+  function show(k,fx){
+    i=(k+C.length)%C.length;var x=C[i],u=base+x[0];
+    $("tv-num").textContent=lab+" "+pad(x[0])+" / "+C.length+" · "+x[3];
+    $("tv-nm").textContent=x[1]+" "+x[2];
+    $("tv-q").textContent=x[4];
+    s.href=u;o.href=u;s.setAttribute("aria-label",op+": "+lab+" "+x[0]+", "+x[2]);
+    if(fx){osd.classList.remove("flip");void osd.offsetWidth;osd.classList.add("flip")}
+  }
+  $("tv-prev").addEventListener("click",function(){show(i-1,1)});
+  $("tv-next").addEventListener("click",function(){show(i+1,1)});
+  f.addEventListener("keydown",function(e){
+    if(e.key==="ArrowLeft"){show(i-1,1);e.preventDefault()}
+    else if(e.key==="ArrowRight"){show(i+1,1);e.preventDefault()}
   });
+  show(0,0);f.classList.add("on");
 })();
 </script>
 </body>

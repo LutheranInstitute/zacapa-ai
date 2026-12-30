@@ -1,0 +1,328 @@
+{
+  "schema": "osw.tv-snapshot/0.1",
+  "note": "Copia de canales.json de æ TV para el PLÆYR de la portada. No guarda URLs de medios: el PLÆYR no incrusta nada; cada toque abre el canal en tv.æl.app (?ch=N). Se regenera con scripts/build.py --snapshot-tv.",
+  "source": "https://tv.xn--l-3fa.app/canales.json",
+  "source_repo": "https://github.com/LutheranInstitute/ae-tv",
+  "fetched_at": "2026-12-29T21:06:23-06:00",
+  "source_sha256": "c929c529265cf20d9c05ba01a273c8811d8e0042579fdbf2f05617602259d052",
+  "source_bytes": 10980,
+  "open": "https://tv.xn--l-3fa.app/?ch={n}",
+  "count": 35,
+  "canales": [
+    {
+      "n": 1,
+      "grupo": "PORTADA",
+      "emoji": "🦞",
+      "nombre": "Why the lobster emojis?",
+      "que": "CLI🏪LLC · la portada, en autoplay sin sonido",
+      "tipo": "embed",
+      "origen": "www.youtube.com"
+    },
+    {
+      "n": 2,
+      "grupo": "CINE",
+      "emoji": "📺",
+      "nombre": "PLÆYR · Enquiridión",
+      "que": "Teología.ai · cuatro películas 9:16 selladas",
+      "tipo": "embed",
+      "origen": "teologia-plaeyr.static.hf.space"
+    },
+    {
+      "n": 3,
+      "grupo": "CINE",
+      "emoji": "🎬",
+      "nombre": "PLÆYR",
+      "que": "Rust × WASM dibuja cada píxel",
+      "tipo": "embed",
+      "origen": "commandprompt-plaeyr.static.hf.space"
+    },
+    {
+      "n": 4,
+      "grupo": "CINE",
+      "emoji": "🏙️",
+      "nombre": "æCiudad · Seúl",
+      "que": "Ciudades por receta en Rust/WASM",
+      "tipo": "embed",
+      "origen": "commandprompt-plaeyr.static.hf.space"
+    },
+    {
+      "n": 5,
+      "grupo": "CINE",
+      "emoji": "🧠",
+      "nombre": "æArc · el vado",
+      "que": "Agentes con autoridad æ0–æ3 y recibos",
+      "tipo": "embed",
+      "origen": "commandprompt-plaeyr.static.hf.space"
+    },
+    {
+      "n": 6,
+      "grupo": "CINE",
+      "emoji": "📜",
+      "nombre": "ScrollGenius 3000",
+      "que": "Teleprompter para la voz de los films 9:16",
+      "tipo": "embed",
+      "origen": "commandprompt-scrollgenius-3000-pro-max-deluxe.static.hf.space"
+    },
+    {
+      "n": 7,
+      "grupo": "RADIO",
+      "emoji": "📻",
+      "nombre": "MPR News",
+      "que": "Minnesota Public Radio · KNOW 91.1",
+      "tipo": "audio",
+      "origen": "nis.stream.publicradio.org"
+    },
+    {
+      "n": 8,
+      "grupo": "RADIO",
+      "emoji": "🎸",
+      "nombre": "The Current",
+      "que": "Minnesota Public Radio · KCMP 89.3",
+      "tipo": "audio",
+      "origen": "current.stream.publicradio.org"
+    },
+    {
+      "n": 9,
+      "grupo": "RADIO",
+      "emoji": "🎻",
+      "nombre": "YourClassical MPR",
+      "que": "Minnesota Public Radio · clásica",
+      "tipo": "audio",
+      "origen": "cms.stream.publicradio.org"
+    },
+    {
+      "n": 10,
+      "grupo": "RADIO",
+      "emoji": "📻",
+      "nombre": "NPR · Texas Public Radio",
+      "que": "KSTX · radio en vivo",
+      "tipo": "audio",
+      "origen": "playerservices.streamtheworld.com"
+    },
+    {
+      "n": 11,
+      "grupo": "PÆGR",
+      "emoji": "📟",
+      "nombre": "PÆGR Holomesh",
+      "que": "Pager 4D OpenSourceWare, sin GPU",
+      "tipo": "embed",
+      "origen": "commandprompt-paegr-holomesh.static.hf.space"
+    },
+    {
+      "n": 12,
+      "grupo": "PÆGR",
+      "emoji": "📟",
+      "nombre": "PÆGR Sideways",
+      "que": "Gira un teléfono viejo y ponlo a trabajar",
+      "tipo": "embed",
+      "origen": "commandprompt-paegr-sideways.static.hf.space"
+    },
+    {
+      "n": 13,
+      "grupo": "SÍMBOLOS",
+      "emoji": "😊",
+      "nombre": "æ.store",
+      "que": "Rosetta Unicode del registro de emoji Æ",
+      "tipo": "embed",
+      "origen": "commandprompt-ae-emoji-store.static.hf.space"
+    },
+    {
+      "n": 14,
+      "grupo": "SÍMBOLOS",
+      "emoji": "🗣️",
+      "nombre": "Neuromitosis · Voz",
+      "que": "La voz para Unicode",
+      "tipo": "embed",
+      "origen": "commandprompt-neuromitosis-voice.static.hf.space"
+    },
+    {
+      "n": 15,
+      "grupo": "SÍMBOLOS",
+      "emoji": "🏛️",
+      "nombre": "Algebræ",
+      "que": "El Álgebra de Yael · siete estructuras",
+      "tipo": "embed",
+      "origen": "commandprompt-algebrae.static.hf.space"
+    },
+    {
+      "n": 16,
+      "grupo": "ESTÁNDARES",
+      "emoji": "📦",
+      "nombre": "llm.store",
+      "que": "Agentes .llm llm/1 firmados con OMS",
+      "tipo": "embed",
+      "origen": "commandprompt-llm-store.static.hf.space"
+    },
+    {
+      "n": 17,
+      "grupo": "ESTÁNDARES",
+      "emoji": "🧿",
+      "nombre": "æ ontology",
+      "que": "El hub æ://: mundos, principios, relaciones",
+      "tipo": "embed",
+      "origen": "commandprompt-ae-ontology.static.hf.space"
+    },
+    {
+      "n": 18,
+      "grupo": "ESTÁNDARES",
+      "emoji": "📐",
+      "nombre": "Design Viewport",
+      "que": "La pantalla manda: el recetario Diva",
+      "tipo": "embed",
+      "origen": "teologia-design-viewport.static.hf.space"
+    },
+    {
+      "n": 19,
+      "grupo": "CASA",
+      "emoji": "🧿",
+      "nombre": "NEUROMITOSIS",
+      "que": "La puerta de entrada pública a æ Home",
+      "tipo": "embed",
+      "origen": "commandprompt-neuromitosis-com.static.hf.space"
+    },
+    {
+      "n": 20,
+      "grupo": "CASA",
+      "emoji": "🧩",
+      "nombre": "æ Advent",
+      "que": "12 días · 24 estrellas · acertijos de computación",
+      "tipo": "embed",
+      "origen": "lutheraninstitute.github.io"
+    },
+    {
+      "n": 21,
+      "grupo": "CASA",
+      "emoji": "🛸",
+      "nombre": "æ Studio",
+      "que": "El estudio de Yæl Méndez · the æ boy",
+      "tipo": "embed",
+      "origen": "myaelmendez.github.io"
+    },
+    {
+      "n": 22,
+      "grupo": "CASA",
+      "emoji": "⚙️",
+      "nombre": "Agentic Environments",
+      "que": "Haz tuyo tu entorno · cabina de skills æ",
+      "tipo": "embed",
+      "origen": "myaelmendez.github.io"
+    },
+    {
+      "n": 23,
+      "grupo": "CINE",
+      "emoji": "🎬",
+      "nombre": "Film Reel 001 · Abre el taller",
+      "que": "#OSW · 90 s · Neuromitosis · filmreel.llm",
+      "tipo": "embed",
+      "origen": "commandprompt-ae.static.hf.space"
+    },
+    {
+      "n": 24,
+      "grupo": "CINE",
+      "emoji": "🌊",
+      "nombre": "FRONTIER 001 · La fábrica que aprende",
+      "que": "38 segundos · voz wæsm · oleaje desde 0:00 · #OSW",
+      "tipo": "embed",
+      "origen": "commandprompt-frontier-001.static.hf.space"
+    },
+    {
+      "n": 25,
+      "grupo": "CINE",
+      "emoji": "📟",
+      "nombre": "VÆWPORT 002 · La cabina que se duplica",
+      "que": "32 segundos · voz wæsm · #OSW",
+      "tipo": "embed",
+      "origen": "commandprompt-vaewport-002.static.hf.space"
+    },
+    {
+      "n": 26,
+      "grupo": "PÆGR",
+      "emoji": "🔬",
+      "nombre": "æ://space · Atlas 4D",
+      "que": "PLÆYR · atlas interactivo Rust/WASM · 102 direcciones",
+      "tipo": "embed",
+      "origen": "myaelmendez.github.io"
+    },
+    {
+      "n": 27,
+      "grupo": "PÆGR",
+      "emoji": "🪽",
+      "nombre": "Teknium 2026 · Hermes Agent",
+      "que": "Caso de estudio independiente · Atlas 4D · 64 lanzamientos y sus fuentes",
+      "tipo": "embed",
+      "origen": "commandprompt-ae.static.hf.space"
+    },
+    {
+      "n": 28,
+      "grupo": "OPENAI SITES",
+      "emoji": "✈️",
+      "nombre": "Fleet Connect",
+      "que": "Ensayo de tres rutas y una sola autorización humana.",
+      "tipo": "embed",
+      "origen": "ae-fleet-connect.teologia-7508.chatgpt.site"
+    },
+    {
+      "n": 29,
+      "grupo": "OPENAI SITES",
+      "emoji": "🎥",
+      "nombre": "PLÆYR · Cámara × Tiempo",
+      "que": "Explora cómo la cámara y el tiempo cambian un plano.",
+      "tipo": "embed",
+      "origen": "plaeyr-camara-tiempo.teologia-7508.chatgpt.site"
+    },
+    {
+      "n": 30,
+      "grupo": "OPENAI SITES",
+      "emoji": "🎛️",
+      "nombre": "PLÆYR · Estándares",
+      "que": "Estándares para innovar con PLÆYR.",
+      "tipo": "embed",
+      "origen": "plaeyr-estandares-para-innovar.teologia-7508.chatgpt.site"
+    },
+    {
+      "n": 31,
+      "grupo": "OPENAI SITES",
+      "emoji": "📟",
+      "nombre": "Grææn · Receipt 001",
+      "que": "Un recibo verificable dentro del pæger.",
+      "tipo": "embed",
+      "origen": "graen-paeger-receipt.teologia-7508.chatgpt.site"
+    },
+    {
+      "n": 32,
+      "grupo": "OPENAI SITES",
+      "emoji": "æ",
+      "nombre": "æ Studio · Agentic Environments",
+      "que": "Entrada pública de æ Studio y su fábrica de estaciones.",
+      "tipo": "embed",
+      "origen": "tv.xn--l-3fa.app"
+    },
+    {
+      "n": 33,
+      "grupo": "OPENAI SITES",
+      "emoji": "🟡",
+      "nombre": "OPENAI",
+      "que": "æ Studio · Agentic Environments · Many agents. One principal.",
+      "tipo": "embed",
+      "origen": "tv.xn--l-3fa.app"
+    },
+    {
+      "n": 34,
+      "grupo": "CINE",
+      "emoji": "🎬",
+      "nombre": "Zacapa.ai · Zacapamericana",
+      "que": "Siete episodios · Atlántico, Shenzhen, Tokio, Santorini, Coronado, Chicago y regreso a Zacapa · Tiny Voca LATAM",
+      "tipo": "embed",
+      "origen": "tv.xn--l-3fa.app"
+    },
+    {
+      "n": 35,
+      "grupo": "INSTITUTO",
+      "emoji": "🌎",
+      "nombre": "mundo · guía del Instituto",
+      "que": "Señales públicas en español · cada una abre solo cuando tocás · fuera de la sala",
+      "tipo": "embed",
+      "origen": "lutheraninstitute.github.io"
+    }
+  ]
+}
