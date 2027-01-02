@@ -106,15 +106,15 @@
   ],
   "player": {
     "name": "PLÆYR · æ TV",
-    "channels": 35,
+    "channels": 49,
     "opens": "https://tv.xn--l-3fa.app/?ch={n}",
     "embeds_media": false,
     "requires_js": true,
     "no_js_fallback": "https://tv.xn--l-3fa.app/",
     "snapshot": "https://zacapa.ai/tv/canales.json",
     "source": "https://tv.xn--l-3fa.app/canales.json",
-    "fetched_at": "2026-12-29T21:06:23-06:00",
-    "source_sha256": "c929c529265cf20d9c05ba01a273c8811d8e0042579fdbf2f05617602259d052"
+    "fetched_at": "2027-01-02T01:00:40-06:00",
+    "source_sha256": "9c22d091a3f91fdb12214e73d0b80b37c08a0245e22d3c3507b6b8748a8a2fb9"
   },
   "support": {
     "label_es": "☕ Apoya al Instituto",

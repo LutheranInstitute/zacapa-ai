@@ -30,7 +30,7 @@ La casa global de #opensourceware · The global home of #opensourceware · A cas
 
 ## æ TV · PLÆYR
 
-- [æ TV](https://tv.xn--l-3fa.app/): 35 canales. El PLÆYR de la portada (solo con JavaScript) muestra el canal y lo abre en tv.æl.app con ?ch=N; no incrusta ni reproduce nada en zacapa.ai. Copia: [tv/canales.json](https://zacapa.ai/tv/canales.json) de https://tv.xn--l-3fa.app/canales.json (2026-12-29T21:06:23-06:00, sha256 c929c529265cf20d9c05ba01a273c8811d8e0042579fdbf2f05617602259d052).
+- [æ TV](https://tv.xn--l-3fa.app/): 49 canales. El PLÆYR de la portada (solo con JavaScript) muestra el canal y lo abre en tv.æl.app con ?ch=N; no incrusta ni reproduce nada en zacapa.ai. Copia: [tv/canales.json](https://zacapa.ai/tv/canales.json) de https://tv.xn--l-3fa.app/canales.json (2027-01-02T01:00:40-06:00, sha256 9c22d091a3f91fdb12214e73d0b80b37c08a0245e22d3c3507b6b8748a8a2fb9).
 
 ## WhatsApp
 

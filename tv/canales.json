@@ -3,11 +3,11 @@
   "note": "Copia de canales.json de æ TV para el PLÆYR de la portada. No guarda URLs de medios: el PLÆYR no incrusta nada; cada toque abre el canal en tv.æl.app (?ch=N). Se regenera con scripts/build.py --snapshot-tv.",
   "source": "https://tv.xn--l-3fa.app/canales.json",
   "source_repo": "https://github.com/LutheranInstitute/ae-tv",
-  "fetched_at": "2026-12-29T21:06:23-06:00",
-  "source_sha256": "c929c529265cf20d9c05ba01a273c8811d8e0042579fdbf2f05617602259d052",
-  "source_bytes": 10980,
+  "fetched_at": "2027-01-02T01:00:40-06:00",
+  "source_sha256": "9c22d091a3f91fdb12214e73d0b80b37c08a0245e22d3c3507b6b8748a8a2fb9",
+  "source_bytes": 15463,
   "open": "https://tv.xn--l-3fa.app/?ch={n}",
-  "count": 35,
+  "count": 49,
   "canales": [
     {
       "n": 1,
@@ -323,6 +323,132 @@
       "que": "Señales públicas en español · cada una abre solo cuando tocás · fuera de la sala",
       "tipo": "embed",
       "origen": "lutheraninstitute.github.io"
+    },
+    {
+      "n": 36,
+      "grupo": "GÆMR",
+      "emoji": "🎮",
+      "nombre": "GÆMR · ORÆGN",
+      "que": "La plataforma de juegos del væwport · 🛩️ despega aquí, cuatro puertas, un pasaporte",
+      "tipo": "embed",
+      "origen": "xn--l-3fa.net"
+    },
+    {
+      "n": 37,
+      "grupo": "GÆMR",
+      "emoji": "🛸",
+      "nombre": "Zacapa",
+      "que": "Atitlán → Zacapa · clases bajo la ceiba, voces opcionales",
+      "tipo": "embed",
+      "origen": "xn--l-3fa.net"
+    },
+    {
+      "n": 38,
+      "grupo": "GÆMR",
+      "emoji": "🏎️",
+      "nombre": "RÆCE",
+      "que": "Carretera 83 de noche · Laredo → Boca Chica, dificultad que se adapta",
+      "tipo": "embed",
+      "origen": "xn--l-3fa.net"
+    },
+    {
+      "n": 39,
+      "grupo": "GÆMR",
+      "emoji": "🚤",
+      "nombre": "IZABAL",
+      "que": "El Estor → Livingston · cuida a los manatíes en El Golfete",
+      "tipo": "embed",
+      "origen": "xn--l-3fa.net"
+    },
+    {
+      "n": 40,
+      "grupo": "GÆMR",
+      "emoji": "⏳",
+      "nombre": "MOTAGUA",
+      "que": "Jade del Cretácico → perezosos gigantes de Estanzuela · el río del tiempo",
+      "tipo": "embed",
+      "origen": "xn--l-3fa.net"
+    },
+    {
+      "n": 41,
+      "grupo": "GÆMR",
+      "emoji": "🛸🛸",
+      "nombre": "DÚO",
+      "que": "wætz y Asimov de Antigua al Caribe · inglés, computación y braille de agentes",
+      "tipo": "embed",
+      "origen": "xn--l-3fa.net"
+    },
+    {
+      "n": 42,
+      "grupo": "HARK·SITES",
+      "emoji": "🔐",
+      "nombre": "Private Client Demo",
+      "que": "æ://PRIVATE CLIENT · la simulación",
+      "tipo": "embed",
+      "origen": "tv.xn--l-3fa.app"
+    },
+    {
+      "n": 43,
+      "grupo": "HARK·SITES",
+      "emoji": "👟",
+      "nombre": "Just Do It? Nike",
+      "que": "Documental: Nike a su mínimo en 13 años",
+      "tipo": "embed",
+      "origen": "tv.xn--l-3fa.app"
+    },
+    {
+      "n": 44,
+      "grupo": "HARK·SITES",
+      "emoji": "🤖",
+      "nombre": "æsymov Viewport Face",
+      "que": "La cara que siente el væwport",
+      "tipo": "embed",
+      "origen": "tv.xn--l-3fa.app"
+    },
+    {
+      "n": 45,
+      "grupo": "HARK·SITES",
+      "emoji": "⌨️",
+      "nombre": "CLI LLC",
+      "que": "Cli in, llc out",
+      "tipo": "embed",
+      "origen": "tv.xn--l-3fa.app"
+    },
+    {
+      "n": 46,
+      "grupo": "TIKTOK",
+      "emoji": "🎵",
+      "nombre": "@rgvkuba · 01",
+      "que": "Yael en TikTok",
+      "tipo": "embed",
+      "origen": "www.tiktok.com"
+    },
+    {
+      "n": 47,
+      "grupo": "TIKTOK",
+      "emoji": "🎵",
+      "nombre": "@rgvkuba · 02",
+      "que": "Yael en TikTok",
+      "tipo": "embed",
+      "origen": "www.tiktok.com"
+    },
+    {
+      "n": 48,
+      "grupo": "ATLAS",
+      "emoji": "🧭",
+      "nombre": "æ://space · 4D",
+      "que": "GitHub y Hugging Face en x·y·z·æ · Asimov propone, vos mantenés para decidir",
+      "tipo": "embed",
+      "origen": "lutheraninstitute.github.io"
+    },
+    {
+      "n": 49,
+      "grupo": "GÆMR",
+      "emoji": "🧩",
+      "nombre": "MI PUEBLO",
+      "que": "El kit: vuela tu pueblo en 3D y haz tu propio juego",
+      "tipo": "embed",
+      "origen": "xn--l-3fa.net"
     }
   ]
 }
